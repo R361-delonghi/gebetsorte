@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <title>Gebetsorte Berlin</title>
+  <meta name="description" content="Karte der Moscheen und Gebetsräume">
+  <meta name="theme-color" content="#f4f3ef" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#121614" media="(prefers-color-scheme: dark)">
+  <meta name="color-scheme" content="light dark">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Gebetsorte">
+  <link rel="preload" href="vendor/inter/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="vendor/maplibre/maplibre-gl.css">
+  <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+  <div id="map" class="map" role="region" aria-label="Karte"></div>
+
+  <!-- Suche und Filter (Handy: schwebend oben, Desktop: oben im Seitenpanel) -->
+  <div class="top-ui">
+    <form class="searchbar" role="search" onsubmit="return false">
+      <span class="searchbar-icon" data-icon="search"></span>
+      <label for="search" class="visually-hidden" data-i18n="search.label">Suche</label>
+      <input id="search" type="search" autocomplete="off" enterkeyhint="search" data-i18n-attr="placeholder:search.placeholder">
+      <button id="search-clear" type="button" class="icon-btn" hidden data-i18n-attr="aria-label:search.clear"><span data-icon="x"></span></button>
+      <button id="btn-info" type="button" class="icon-btn" data-i18n-attr="aria-label:btn.info"><span data-icon="info"></span></button>
+    </form>
+    <div id="chips" class="chips" role="toolbar" data-i18n-attr="aria-label:filter.title"></div>
+  </div>
+
+  <!-- Bottom Sheet (Handy) / Seitenpanel (Desktop) -->
+  <section id="sheet" class="sheet" aria-label="Orte" data-snap="collapsed">
+    <div class="sheet-handle" aria-hidden="true"><span></span></div>
+    <div id="sheet-head" class="sheet-head"></div>
+    <div id="sheet-scroll" class="sheet-scroll"></div>
+  </section>
+
+  <!-- Runde Kartenbuttons rechts unten -->
+  <div class="fabs">
+    <button id="btn-compass" type="button" class="fab small" hidden data-i18n-attr="aria-label:map.north;title:map.north"><span data-icon="compass"></span></button>
+    <div class="fab-group">
+      <button id="btn-zoom-in" type="button" class="fab" data-i18n-attr="aria-label:map.zoomIn;title:map.zoomIn"><span data-icon="plus"></span></button>
+      <button id="btn-zoom-out" type="button" class="fab" data-i18n-attr="aria-label:map.zoomOut;title:map.zoomOut"><span data-icon="minus"></span></button>
+    </div>
+    <button id="btn-locate" type="button" class="fab locate" data-i18n-attr="aria-label:geo.toMe;title:geo.toMe"><span data-icon="locate-fixed"></span></button>
+  </div>
+
+  <!-- Standort-Abfrage beim Start -->
+  <dialog id="geo-dialog" class="modal" aria-labelledby="geo-title">
+    <div class="modal-body center">
+      <div class="modal-icon" data-icon="navigation"></div>
+      <h2 id="geo-title" data-i18n="geoPrompt.title"></h2>
+      <p data-i18n="geoPrompt.text"></p>
+      <p class="small" data-i18n="geoPrompt.privacy"></p>
+      <div class="modal-actions">
+        <button type="button" class="btn primary block" id="geo-allow" data-i18n="geoPrompt.allow"></button>
+        <button type="button" class="btn ghost block" id="geo-later" data-i18n="geoPrompt.later"></button>
+      </div>
+    </div>
+  </dialog>
+
+  <dialog id="prayer-dialog" class="modal" aria-labelledby="prayer-title">
+    <div class="modal-head">
+      <h2 id="prayer-title" data-i18n="prayer.title">Gebetszeiten</h2>
+      <button type="button" class="icon-btn" data-close data-i18n-attr="aria-label:btn.close"><span data-icon="x"></span></button>
+    </div>
+    <div id="prayer-body" class="modal-body"></div>
+  </dialog>
+
+  <dialog id="filter-dialog" class="modal" aria-labelledby="filter-title">
+    <div class="modal-head">
+      <h2 id="filter-title" data-i18n="filter.title">Filter</h2>
+      <button type="button" class="icon-btn" data-close data-i18n-attr="aria-label:btn.close"><span data-icon="x"></span></button>
+    </div>
+    <div id="filter-body" class="modal-body"></div>
+  </dialog>
+
+  <dialog id="info-dialog" class="modal" aria-labelledby="info-title">
+    <div class="modal-head">
+      <h2 id="info-title" data-i18n="info.title">Über diese App</h2>
+      <button type="button" class="icon-btn" data-close data-i18n-attr="aria-label:btn.close"><span data-icon="x"></span></button>
+    </div>
+    <div id="info-body" class="modal-body"></div>
+  </dialog>
+
+  <script src="vendor/maplibre/maplibre-gl.js"></script>
+  <script src="vendor/adhan/adhan.umd.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

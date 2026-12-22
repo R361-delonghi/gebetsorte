@@ -1,0 +1,4399 @@
+{
+  "attribution" : "© OpenStreetMap-Mitwirkende",
+  "city" : "berlin",
+  "count" : 106,
+  "generated" : "2026-12-22T13:22:09Z",
+  "license" : "ODbL 1.0",
+  "licenseUrl" : "https://opendatacommons.org/licenses/odbl/1-0/",
+  "osmTimestamp" : "2026-12-22T12:57:21Z",
+  "places" : [
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Buckow"
+      },
+      "id" : "node/11879120263",
+      "lat" : 52.429941,
+      "lon" : 13.464885,
+      "name" : "",
+      "osmId" : "node/11879120263",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/11879120263",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/11879120263"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : null,
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "4",
+        "postcode" : "12053",
+        "street" : "Leykestraße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "erg/afrikanische-islamische-moschee",
+      "lat" : 52.474843,
+      "lon" : 13.428992,
+      "name" : "Afrikanische Islamische Moschee",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "90",
+        "postcode" : "13357",
+        "street" : "Bellermannstraße",
+        "suburb" : "Gesundbrunnen"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "node/4139472262",
+      "lat" : 52.554119,
+      "lon" : 13.385559,
+      "name" : "Akşemseddin Camii",
+      "osmId" : "node/4139472262",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/4139472262",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/4139472262"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "90",
+        "addr:postcode" : "13357",
+        "addr:street" : "Bellermannstraße",
+        "addr:suburb" : "Gesundbrunnen",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2023-07-16",
+        "name" : "Akşemseddin Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "operator:wikidata" : "Q881198",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "39",
+        "postcode" : "13353",
+        "street" : "Brüsseler Straße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "node/6288821537",
+      "lat" : 52.546528,
+      "lon" : 13.349479,
+      "name" : "Al Firdaus Moschee",
+      "osmId" : "node/6288821537",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/6288821537",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/6288821537"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "39",
+        "addr:postcode" : "13353",
+        "addr:street" : "Brüsseler Straße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2026-08-26",
+        "name" : "Al Firdaus Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Tempelhof-Schöneberg",
+        "ortsteil" : "Tempelhof"
+      },
+      "id" : "way/135402574",
+      "lat" : 52.465342,
+      "lon" : 13.377197,
+      "name" : "Al Torath e.V. Moschee und Islamisches Kulturzentrum",
+      "osmId" : "way/135402574",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/135402574",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/135402574"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "church",
+        "building:levels" : "1",
+        "check_date" : "2026-02-08",
+        "denomination" : "shia",
+        "name" : "Al Torath e.V. Moschee und Islamisches Kulturzentrum",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "17",
+        "postcode" : "10557",
+        "street" : "Perleberger Straße",
+        "suburb" : "Moabit"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Moabit"
+      },
+      "id" : "erg/al-hassanein",
+      "lat" : 52.533271,
+      "lon" : 13.351798,
+      "name" : "Al-Hassanein",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        },
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Abgeordnetenhaus Berlin, Drucksache 19/25409 (Antwort vom 20.03.2026): nennt die Gemeinde als aktiv, ohne Adresse",
+          "type" : "ergaenzung",
+          "url" : "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25409.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IGS"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "21",
+        "postcode" : "13357",
+        "street" : "Badstraße",
+        "suburb" : "Gesundbrunnen"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "node/4009581509",
+      "lat" : 52.551925,
+      "lon" : 13.382803,
+      "name" : "Al-Iman-Moschee",
+      "osmId" : "node/4009581509",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/4009581509",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/4009581509"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "21",
+        "addr:postcode" : "13357",
+        "addr:street" : "Badstraße",
+        "addr:suburb" : "Gesundbrunnen",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Al-Iman-Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "yes"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "79",
+        "postcode" : "12049",
+        "street" : "Flughafenstraße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "erg/al-irschad-marqaz-al-qaem",
+      "lat" : 52.480113,
+      "lon" : 13.421885,
+      "name" : "Al-Irschad / Marqaz Al-Qaem",
+      "note" : "Adresse laut Quelle: Flughafenstr. 79/81",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IGS"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "25",
+        "postcode" : "13435",
+        "street" : "Eichhorster Weg",
+        "suburb" : "Märkisches Viertel"
+      },
+      "district" : {
+        "bezirk" : "Reinickendorf",
+        "ortsteil" : "Märkisches Viertel"
+      },
+      "id" : "node/8570055807",
+      "lat" : 52.5986,
+      "lon" : 13.343357,
+      "name" : "Al-Khayr Moschee",
+      "osmId" : "node/8570055807",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/8570055807",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/8570055807"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "25",
+        "addr:postcode" : "13435",
+        "addr:street" : "Eichhorster Weg",
+        "addr:suburb" : "Märkisches Viertel",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2026-09-10",
+        "level" : "0",
+        "name" : "Al-Khayr Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Tschetschenisches Kulturzentrum e. V.",
+        "religion" : "muslim",
+        "short_name" : null,
+        "start_date" : "2015",
+        "website" : "https://www.masjid-al-khayr.de/"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "98",
+        "postcode" : "12043",
+        "street" : "Kienitzer Straße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "erg/al-mustafa-moschee",
+      "lat" : 52.47636,
+      "lon" : 13.425497,
+      "name" : "Al-Mustafa Moschee",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IGS"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "3",
+        "postcode" : "12057",
+        "street" : "Haberstraße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "way/27102241",
+      "lat" : 52.464227,
+      "lon" : 13.46542,
+      "name" : "al-Nur Moschee",
+      "osmId" : "way/27102241",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/27102241",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/27102241"
+        },
+        {
+          "id" : "Q15616559",
+          "type" : "wikidata",
+          "url" : "https://www.wikidata.org/wiki/Q15616559"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "3",
+        "addr:postcode" : "12057",
+        "addr:street" : "Haberstraße",
+        "addr:suburb" : "Neukölln",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "yes",
+        "name" : "al-Nur Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "website" : "http://www.al-nur-moschee.de/",
+        "wikidata" : "Q15616559"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "51-52",
+        "postcode" : "12059",
+        "street" : "Harzer Straße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/5102322080",
+      "lat" : 52.482989,
+      "lon" : 13.452399,
+      "name" : "Al-Torath e.V.",
+      "osmId" : "node/5102322080",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5102322080",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5102322080"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "51-52",
+        "addr:postcode" : "12059",
+        "addr:street" : "Harzer Straße",
+        "addr:suburb" : "Neukölln",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2024-07-07",
+        "denomination" : "shia",
+        "email" : "m.amer@web.de",
+        "name" : "Al-Torath e.V.",
+        "name:ar" : "مسجد التوراث",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Islamische Gemeinschaft der schiitischen Gemeinden Deutschlands e.V. (IGS)",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "70",
+        "postcode" : "13355",
+        "street" : "Brunnenstraße",
+        "suburb" : "Gesundbrunnen"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "erg/arresalah-moschee",
+      "lat" : 52.541554,
+      "lon" : 13.393774,
+      "name" : "Arresalah Moschee",
+      "note" : "Adresse laut Quelle: Brunnenstr. 70/71",
+      "osmId" : "node/2477352558",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        },
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Abgeordnetenhaus Berlin, Drucksache 19/25409 (Antwort vom 20.03.2026): nennt die Gemeinde als aktiv, ohne Adresse",
+          "type" : "ergaenzung",
+          "url" : "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25409.pdf"
+        },
+        {
+          "id" : "node/2477352558",
+          "note" : "in OSM nicht als Gebetsort eingetragen (office=association)",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/2477352558"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "14",
+        "postcode" : "13353",
+        "street" : "Torfstraße",
+        "suburb" : "Wedding"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "wikidata/Q24237616",
+      "lat" : 52.54118,
+      "lon" : 13.35116,
+      "name" : "As-Sahaba-Moschee",
+      "note" : "Steht in Wikidata (Q24237616), dort ohne Adresse. Dieser Eintrag liefert nur die Adresse.",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "Q24237616",
+          "type" : "wikidata",
+          "url" : "https://www.wikidata.org/wiki/Q24237616"
+        },
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "wikidata" : "Q24237616"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : "3",
+        "postcode" : null,
+        "street" : "Jasmunder Straße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "node/5970060886",
+      "lat" : 52.539143,
+      "lon" : 13.388708,
+      "name" : "Ashab-i Kehf Camii",
+      "osmId" : "node/5970060886",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5970060886",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5970060886"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:housenumber" : "3",
+        "addr:street" : "Jasmunder Straße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2026-05-17",
+        "name" : "Ashab-i Kehf Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Moabit"
+      },
+      "id" : "way/42162143",
+      "lat" : 52.531486,
+      "lon" : 13.342488,
+      "name" : "Ayasofya Moschee",
+      "osmId" : "way/42162143",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/42162143",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/42162143"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "residential",
+        "check_date" : "2023-07-24",
+        "name" : "Ayasofya Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "limited"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "64",
+        "postcode" : "10963",
+        "street" : "Großbeerenstraße",
+        "suburb" : "Kreuzberg"
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "erg/az-zahraa-versammlung",
+      "lat" : 52.494401,
+      "lon" : 13.384073,
+      "name" : "Az-Zahraa Versammlung",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "12",
+        "postcode" : "12049",
+        "street" : "Selchower Straße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/5970082401",
+      "lat" : 52.478795,
+      "lon" : 13.421184,
+      "name" : "Baitul Mukarram Masjid e.V.",
+      "osmId" : "node/5970082401",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5970082401",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5970082401"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "12",
+        "addr:postcode" : "12049",
+        "addr:street" : "Selchower Straße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2024-08-24",
+        "name" : "Baitul Mukarram Masjid e.V.",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "no"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "18",
+        "postcode" : "13347",
+        "street" : "Lindower Straße",
+        "suburb" : "Wedding"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "erg/bayezid-camii",
+      "lat" : 52.543884,
+      "lon" : 13.367921,
+      "name" : "Bayezid Camii",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "VIKZ"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "17",
+        "postcode" : "13357",
+        "street" : "Buttmannstraße",
+        "suburb" : "Gesundbrunnen"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "erg/bengalisch-islamisches-kulturzentrum-masjid-al-ummah",
+      "lat" : 52.551973,
+      "lon" : 13.378935,
+      "name" : "Bengalisch-islamisches Kulturzentrum / Masjid Al-Ummah",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "16",
+        "postcode" : "13359",
+        "street" : "Drontheimer Straße",
+        "suburb" : "Gesundbrunnen"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "node/3737533306",
+      "lat" : 52.559475,
+      "lon" : 13.377225,
+      "name" : "Bilal Moschee",
+      "osmId" : "node/3737533306",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/3737533306",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/3737533306"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "16",
+        "addr:postcode" : "13359",
+        "addr:street" : "Drontheimer Straße",
+        "addr:suburb" : "Gesundbrunnen",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "denomination" : "sunni",
+        "name" : "Bilal Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Masjid-E-Bilal DMK e.V.",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "90",
+        "postcode" : "13581",
+        "street" : "Seeburger Straße",
+        "suburb" : "Wilhelmstadt"
+      },
+      "district" : {
+        "bezirk" : "Spandau",
+        "ortsteil" : "Wilhelmstadt"
+      },
+      "id" : "way/539781482",
+      "lat" : 52.52846,
+      "lon" : 13.193937,
+      "name" : "Büyük Camii",
+      "osmId" : "way/539781482",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/539781482",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/539781482"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "90",
+        "addr:postcode" : "13581",
+        "addr:street" : "Seeburger Straße",
+        "addr:suburb" : "Wilhelmstadt",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "mosque",
+        "check_date" : "2025-04-07",
+        "name" : "Büyük Camii",
+        "name:de" : "Große Moschee",
+        "network" : "Verband der Islamischen Kulturzentren e.V.",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Spandauer Kulturverein zur Integration und Bildung e.V.",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "43",
+        "postcode" : "12053",
+        "street" : "Flughafenstraße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "way/43316457",
+      "lat" : 52.48059,
+      "lon" : 13.426995,
+      "name" : "Dar-al-Salam-Moschee - Haus des Friedens",
+      "osmId" : "way/43316457",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/43316457",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/43316457"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "43",
+        "addr:postcode" : "12053",
+        "addr:street" : "Flughafenstraße",
+        "addr:suburb" : "Neukölln",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "mosque",
+        "building:levels" : "3",
+        "check_date" : "2026-04-07",
+        "name" : "Dar-al-Salam-Moschee - Haus des Friedens",
+        "name:fa" : "مسجد دارالسلام",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "4",
+        "postcode" : "10997",
+        "street" : "Falckensteinstraße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "node/5102337476",
+      "lat" : 52.500017,
+      "lon" : 13.443414,
+      "name" : "Deutsch-libanesische Al-Balagh e.V.",
+      "osmId" : "node/5102337476",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5102337476",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5102337476"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "4",
+        "addr:postcode" : "10997",
+        "addr:street" : "Falckensteinstraße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "contact:email" : "bajouk@t-online.de",
+        "denomination" : "shia",
+        "name" : "Deutsch-libanesische Al-Balagh e.V.",
+        "name:ar" : "مسجد البلاغ الألمانية لبناني",
+        "name:de" : "Deutsch-libanesische Al-Balagh e.V.",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Islamische Gemeinschaft der schiitischen Gemeinden Deutschlands e.V. (IGS)",
+        "religion" : "muslim",
+        "short_name" : null,
+        "source" : "http://www.igs-deutschland.org/die-igs/moscheekarte"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : "15",
+        "postcode" : null,
+        "street" : "Katzlerstraße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Tempelhof-Schöneberg",
+        "ortsteil" : "Schöneberg"
+      },
+      "id" : "node/5970017362",
+      "lat" : 52.491734,
+      "lon" : 13.369115,
+      "name" : "Ditib Anadolu Camii",
+      "osmId" : "node/5970017362",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5970017362",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5970017362"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:housenumber" : "15",
+        "addr:street" : "Katzlerstraße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Ditib Anadolu Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "phone" : "+49 30 21756157",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "112",
+        "postcode" : "12043",
+        "street" : "Richardstraße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/8458615128",
+      "lat" : 52.478994,
+      "lon" : 13.439441,
+      "name" : "Ditib Berlin Yeni Cami",
+      "osmId" : "node/8458615128",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/8458615128",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/8458615128"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "112",
+        "addr:postcode" : "12043",
+        "addr:street" : "Richardstraße",
+        "addr:suburb" : "Neukölln",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "contact:facebook" : "https://www.facebook.com/Ditib-Yeni-Camii-in-Berlin-736726623077778/",
+        "name" : "Ditib Berlin Yeni Cami",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "operator:wikidata" : "Q881198",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : "128",
+        "postcode" : null,
+        "street" : "Holländerstraße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Reinickendorf",
+        "ortsteil" : "Reinickendorf"
+      },
+      "id" : "node/6168035493",
+      "lat" : 52.562326,
+      "lon" : 13.363649,
+      "name" : "Ditib Koca Sinan Camii",
+      "osmId" : "node/6168035493",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/6168035493",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/6168035493"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:housenumber" : "128",
+        "addr:street" : "Holländerstraße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2024-07-04",
+        "name" : "Ditib Koca Sinan Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "30",
+        "postcode" : "13405",
+        "street" : "Meteorstraße",
+        "suburb" : "Reinickendorf"
+      },
+      "district" : {
+        "bezirk" : "Reinickendorf",
+        "ortsteil" : "Reinickendorf"
+      },
+      "id" : "erg/dzemat-ikre-berlin-bosniakische-gemeinde-ikre-berlin",
+      "lat" : 52.563347,
+      "lon" : 13.32162,
+      "name" : "Dzemat Ikre Berlin / Bosniakische Gemeinde Ikre Berlin",
+      "note" : null,
+      "osmId" : "node/5433698122",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        },
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Abgeordnetenhaus Berlin, Drucksache 19/25409 (Antwort vom 20.03.2026): nennt die Gemeinde als aktiv, ohne Adresse",
+          "type" : "ergaenzung",
+          "url" : "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25409.pdf"
+        },
+        {
+          "id" : "node/5433698122",
+          "note" : "in OSM nicht als Gebetsort eingetragen (amenity=community_centre)",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5433698122"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IGBD"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "2",
+        "postcode" : "12101",
+        "street" : "Tempelhofer Damm",
+        "suburb" : "Tempelhof"
+      },
+      "district" : {
+        "bezirk" : "Tempelhof-Schöneberg",
+        "ortsteil" : "Tempelhof"
+      },
+      "id" : "erg/elite-bildung",
+      "lat" : 52.483951,
+      "lon" : 13.385628,
+      "name" : "Elite Bildung",
+      "note" : "Bildungsverein, in der Senatsstudie als Gebetsraum geführt",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "Hizmet"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Tempelhof-Schöneberg",
+        "ortsteil" : "Schöneberg"
+      },
+      "id" : "node/5760441944",
+      "lat" : 52.48798,
+      "lon" : 13.358783,
+      "name" : "Emir Sultan",
+      "osmId" : "node/5760441944",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5760441944",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5760441944"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Emir Sultan",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Emir Sultan Kulturhaus e.V",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Charlottenburg-Wilmersdorf",
+        "ortsteil" : "Charlottenburg"
+      },
+      "id" : "node/10599872965",
+      "lat" : 52.519275,
+      "lon" : 13.290768,
+      "name" : "Ensar Camii",
+      "osmId" : "node/10599872965",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/10599872965",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/10599872965"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2025-08-08",
+        "contact:facebook" : "https://de-de.facebook.com/ensarcamiiberlin/",
+        "name" : "Ensar Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Ensar Camii e.V.",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "189",
+        "postcode" : "10999",
+        "street" : "Oranienstraße",
+        "suburb" : "Kreuzberg"
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "erg/ertugrul-gazi-camii",
+      "lat" : 52.500109,
+      "lon" : 13.421789,
+      "name" : "Ertuğrul Gazi Camii",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "node/4381394730",
+      "lat" : 52.54362,
+      "lon" : 13.366318,
+      "name" : "Eyüp Sultan Moschee",
+      "osmId" : "node/4381394730",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/4381394730",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/4381394730"
+        },
+        {
+          "id" : "way/275931644",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/275931644"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "mosque",
+        "building:levels" : "2",
+        "check_date" : "2024-02-25",
+        "name" : "Eyüp Sultan Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "source" : "Geoportal Berlin / ALKIS"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "way/265323207",
+      "lat" : 52.49826,
+      "lon" : 13.441719,
+      "name" : "Fatih Moschee",
+      "osmId" : "way/265323207",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/265323207",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/265323207"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "mosque",
+        "building:levels" : "5",
+        "check_date" : "2025-08-31",
+        "name" : "Fatih Moschee",
+        "name:fa" : "مسجد فاتح",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "no"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "11",
+        "postcode" : "12055",
+        "street" : "Schöneweider Straße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/1976696605",
+      "lat" : 52.471858,
+      "lon" : 13.445666,
+      "name" : "Gazi Osman Pasa Moschee eV",
+      "osmId" : "node/1976696605",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/1976696605",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/1976696605"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "11",
+        "addr:postcode" : "12055",
+        "addr:street" : "Schöneweider Straße",
+        "addr:suburb" : "Neukölln",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2024-04-02",
+        "name" : "Gazi Osman Pasa Moschee eV",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "limited"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "129",
+        "postcode" : "13359",
+        "street" : "Koloniestraße",
+        "suburb" : "Gesundbrunnen"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "node/4061948098",
+      "lat" : 52.559075,
+      "lon" : 13.378641,
+      "name" : "Haci Bayram Moschee e.V.",
+      "osmId" : "node/4061948098",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/4061948098",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/4061948098"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "129",
+        "addr:postcode" : "13359",
+        "addr:street" : "Koloniestraße",
+        "addr:suburb" : "Gesundbrunnen",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2025-02-12",
+        "name" : "Haci Bayram Moschee e.V.",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "website" : "http://haci-bayram-moschee.de"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "18",
+        "postcode" : "12047",
+        "street" : "Sonnenallee",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/2759261083",
+      "lat" : 52.48605,
+      "lon" : 13.427377,
+      "name" : "Hamidiye Camii",
+      "osmId" : "node/2759261083",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/2759261083",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/2759261083"
+        },
+        {
+          "id" : "way/451474039",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/451474039"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "18",
+        "addr:postcode" : "12047",
+        "addr:street" : "Sonnenallee",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "mosque",
+        "building:levels" : "2",
+        "denomination" : "sunni",
+        "name" : "Hamidiye Camii",
+        "name:en" : "Hamidiye Mosque",
+        "name:ku" : "Mizgefta Hemîdiye",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "yes"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "26",
+        "postcode" : "10961",
+        "street" : "Riemannstraße",
+        "suburb" : "Kreuzberg"
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "erg/hasan-basri-moschee",
+      "lat" : 52.490856,
+      "lon" : 13.390761,
+      "name" : "Hasan-Basri-Moschee",
+      "note" : "Senatsstudie (Stand 2018): Nostizstr. 19, 10961; Presseberichte: Nostitzstraße",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Verbandsseite",
+          "status" : "unbestätigt",
+          "title" : "Islamische Föderation in Berlin – Mitgliedsvereine",
+          "type" : "ergaenzung",
+          "url" : "https://www.if-berlin.de/mitgliedsvereine/"
+        },
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018 – dort noch: Nostizstr. 19, 10961",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        },
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Presseartikel",
+          "status" : "unbestätigt",
+          "title" : "Berliner Zeitung: „Hasan-Basri-Moschee in der Nostitzstraße“ (nennt nur die Straße)",
+          "type" : "ergaenzung",
+          "url" : "https://www.berliner-zeitung.de/article/hasan-basri-moschee-in-der-nostitzstrasse-fenster-von-moschee-in-kreuzberg-mit-pflastersteinen-eingeworfen-479384"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IFB"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "16",
+        "postcode" : "10559",
+        "street" : "Rathenower Straße",
+        "suburb" : "Moabit"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Moabit"
+      },
+      "id" : "erg/haus-der-weisheit-darul-hikma",
+      "lat" : 52.529801,
+      "lon" : 13.353808,
+      "name" : "Haus der Weisheit / Darul Hikma",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        },
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Abgeordnetenhaus Berlin, Drucksache 19/25409 (Antwort vom 20.03.2026): nennt die Gemeinde als aktiv, ohne Adresse",
+          "type" : "ergaenzung",
+          "url" : "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25409.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "57",
+        "postcode" : "10551",
+        "street" : "Waldstraße",
+        "suburb" : "Moabit"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Moabit"
+      },
+      "id" : "erg/haus-der-weisheit-darul-hikma-waldstrasse",
+      "lat" : 52.528,
+      "lon" : 13.330487,
+      "name" : "Haus der Weisheit / Darul Hikma (Waldstraße)",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "101",
+        "postcode" : "13585",
+        "street" : "Neuendorfer Straße",
+        "suburb" : "Spandau"
+      },
+      "district" : {
+        "bezirk" : "Spandau",
+        "ortsteil" : "Spandau"
+      },
+      "id" : "erg/hoca-ahmet-yesevi-camii",
+      "lat" : 52.542503,
+      "lon" : 13.205861,
+      "name" : "Hoca Ahmet Yesevi Camii",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Tempelhof-Schöneberg",
+        "ortsteil" : "Tempelhof"
+      },
+      "id" : "node/5988221849",
+      "lat" : 52.457526,
+      "lon" : 13.39505,
+      "name" : "Ibrahim-al-Khalil-Moschee",
+      "osmId" : "node/5988221849",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5988221849",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5988221849"
+        },
+        {
+          "id" : "Q23785369",
+          "type" : "wikidata",
+          "url" : "https://www.wikidata.org/wiki/Q23785369"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "denomination" : "sunni",
+        "name" : "Ibrahim-al-Khalil-Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "no",
+        "wikidata" : "Q23785369",
+        "wikipedia" : "de:Ibrahim-al-Khalil-Moschee"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "47A",
+        "postcode" : "13349",
+        "street" : "Müllerstraße",
+        "suburb" : "Wedding"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "erg/idara-minhaj-ul-quran-pakistanisches-kulturzentrum",
+      "lat" : 52.551929,
+      "lon" : 13.349848,
+      "name" : "Idara Minhaj-ul-Quran / Pakistanisches Kulturzentrum",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        },
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Abgeordnetenhaus Berlin, Drucksache 19/25409 (Antwort vom 20.03.2026): nennt die Gemeinde als aktiv, ohne Adresse",
+          "type" : "ergaenzung",
+          "url" : "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25409.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "4",
+        "postcode" : "13435",
+        "street" : "Finsterwalder Straße",
+        "suburb" : "Märkisches Viertel"
+      },
+      "district" : {
+        "bezirk" : "Reinickendorf",
+        "ortsteil" : "Märkisches Viertel"
+      },
+      "id" : "way/78224053",
+      "lat" : 52.596479,
+      "lon" : 13.339561,
+      "name" : "IGMG Medine Moschee Berlin",
+      "osmId" : "way/78224053",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/78224053",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/78224053"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "4",
+        "addr:postcode" : "13435",
+        "addr:street" : "Finsterwalder Straße",
+        "addr:suburb" : "Märkisches Viertel",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "mosque",
+        "building:levels" : "1",
+        "email" : "info@medine.berlin-igmg.de",
+        "name" : "IGMG Medine Moschee Berlin",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "IGMG – Islamische Gemeinschaft Milli Görüs Ortsverein Wittenau – Medine Moschee e.V.",
+        "religion" : "muslim",
+        "short_name" : null,
+        "source" : "Geoportal Berlin / ALKIS Berlin - Gebäude",
+        "website" : "https://medine.berlin-igmg.de/"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : "50a",
+        "postcode" : null,
+        "street" : "Reinickendorfer Straße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "node/13241106232",
+      "lat" : 52.550913,
+      "lon" : 13.368021,
+      "name" : "Ikra Bashkimi",
+      "osmId" : "node/13241106232",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/13241106232",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/13241106232"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:floor" : "0",
+        "addr:housenumber" : "50a",
+        "addr:street" : "Reinickendorfer Straße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2025-10-17",
+        "level" : "0",
+        "name" : "Ikra Bashkimi",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Albanisch Moschee e.V.",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "93",
+        "postcode" : "12053",
+        "street" : "Reuterstraße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/6666493460",
+      "lat" : 52.481724,
+      "lon" : 13.429059,
+      "name" : "Imam Riza Moschee",
+      "osmId" : "node/6666493460",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/6666493460",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/6666493460"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "93",
+        "addr:postcode" : "12053",
+        "addr:street" : "Reuterstraße",
+        "addr:suburb" : "Neukölln",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Imam Riza Moschee",
+        "name:fa" : "مسجد امام رضا",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "1",
+        "postcode" : "10557",
+        "street" : "Feldzeugmeisterstraße",
+        "suburb" : "Moabit"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Moabit"
+      },
+      "id" : "node/2529484537",
+      "lat" : 52.5329,
+      "lon" : 13.351938,
+      "name" : "Indonesisches Weisheits- & Kulturzentrum",
+      "osmId" : "node/2529484537",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/2529484537",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/2529484537"
+        },
+        {
+          "id" : "Q12497270",
+          "type" : "wikidata",
+          "url" : "https://www.wikidata.org/wiki/Q12497270"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housename" : "IWKZ e.V.",
+        "addr:housenumber" : "1",
+        "addr:postcode" : "10557",
+        "addr:street" : "Feldzeugmeisterstraße",
+        "addr:suburb" : "Moabit",
+        "alt_name" : "Masjid Al-Falah",
+        "amenity" : "place_of_worship",
+        "check_date" : "2025-07-26",
+        "denomination" : "sunni",
+        "name" : "Indonesisches Weisheits- & Kulturzentrum",
+        "note" : "Indonesian",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "website" : "https://iwkz.de/",
+        "wikidata" : "Q12497270"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "node/535628093",
+      "lat" : 52.498127,
+      "lon" : 13.40128,
+      "name" : "Inssan-Moschee",
+      "osmId" : "node/535628093",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/535628093",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/535628093"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2022-11-16",
+        "level" : "0",
+        "name" : "Inssan-Moschee",
+        "name:fa" : "مسجد انسان",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "limited"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "184",
+        "postcode" : "12355",
+        "street" : "Köpenicker Straße",
+        "suburb" : "Rudow"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Rudow"
+      },
+      "id" : "erg/institut-fur-islamische-information",
+      "lat" : 52.418478,
+      "lon" : 13.496902,
+      "name" : "Institut für Islamische Information (I-ISIN)",
+      "note" : "Bildungsverein, in der Senatsstudie als Gebetsraum geführt",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "Hizmet"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "32A",
+        "postcode" : "13359",
+        "street" : "Drontheimer Straße",
+        "suburb" : "Gesundbrunnen"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "node/3332061408",
+      "lat" : 52.558761,
+      "lon" : 13.374647,
+      "name" : "Interkulturelles Zentrum für Dialog und Bildung e.V.",
+      "osmId" : "node/3332061408",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/3332061408",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/3332061408"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "32A",
+        "addr:postcode" : "13359",
+        "addr:street" : "Drontheimer Straße",
+        "addr:suburb" : "Gesundbrunnen",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "contact:phone" : "+49 30 49500803",
+        "denomination" : "sunni",
+        "level" : "4",
+        "name" : "Interkulturelles Zentrum für Dialog und Bildung e.V.",
+        "name:ar" : "المركز الثقافي للحوار والتاهيل",
+        "official_name" : null,
+        "old_name" : null,
+        "opening_hours" : "sunrise-sunset",
+        "operator" : null,
+        "religion" : "muslim",
+        "service_times" : "sunrise-sunset",
+        "short_name" : null,
+        "source" : "Geoportal Berlin / Hauskoordinaten",
+        "website" : "https://izdb-berlin.de/",
+        "wheelchair" : "yes"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "5",
+        "postcode" : "12099",
+        "street" : "Ordensmeisterstraße",
+        "suburb" : "Tempelhof"
+      },
+      "district" : {
+        "bezirk" : "Tempelhof-Schöneberg",
+        "ortsteil" : "Tempelhof"
+      },
+      "id" : "erg/islamische-gemeinde-der-iraner-in-berlin-brandenburg",
+      "lat" : 52.456815,
+      "lon" : 13.389329,
+      "name" : "Islamische Gemeinde der Iraner in Berlin-Brandenburg",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IGS"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Tempelhof-Schöneberg",
+        "ortsteil" : "Mariendorf"
+      },
+      "id" : "node/14511566117",
+      "lat" : 52.44858,
+      "lon" : 13.384536,
+      "name" : "Islamische Gemeinde Mariendorf e.V.",
+      "osmId" : "node/14511566117",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/14511566117",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/14511566117"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2026-12-22",
+        "name" : "Islamische Gemeinde Mariendorf e.V.",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "24",
+        "postcode" : "12107",
+        "street" : "Im Lesachtal",
+        "suburb" : "Mariendorf"
+      },
+      "district" : {
+        "bezirk" : "Tempelhof-Schöneberg",
+        "ortsteil" : "Mariendorf"
+      },
+      "id" : "node/2848134843",
+      "lat" : 52.424788,
+      "lon" : 13.402553,
+      "name" : "Islamisches Imam Hassan Werk e.V.",
+      "osmId" : "node/2848134843",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/2848134843",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/2848134843"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "24",
+        "addr:postcode" : "12107",
+        "addr:street" : "Im Lesachtal",
+        "addr:suburb" : "Mariendorf",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "denomination" : "shia",
+        "name" : "Islamisches Imam Hassan Werk e.V.",
+        "name:ar" : "مسجد عمل الإسلامي الإمام الحسن",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Islamische Gemeinschaft der schiitischen Gemeinden Deutschlands e.V. (IGS)",
+        "religion" : "muslim",
+        "short_name" : null,
+        "source" : "Geoportal Berlin / Hauskoordinaten;http://www.igs-deutschland.org/die-igs/moscheekarte"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "27",
+        "postcode" : "12045",
+        "street" : "Finowstraße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "erg/islamisches-kultur-und-erziehungszentrum",
+      "lat" : 52.48187,
+      "lon" : 13.442302,
+      "name" : "Islamisches Kultur- und Erziehungszentrum",
+      "note" : "Adresse laut Quelle: Finowstr. 27, Hinterhaus",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "ZMD"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "node/4040784008",
+      "lat" : 52.500818,
+      "lon" : 13.418398,
+      "name" : "Islamisches Kulturzentrum der Bosniaken in Berlin",
+      "osmId" : "node/4040784008",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/4040784008",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/4040784008"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "contact:website" : "http://www.ikc-berlin.de",
+        "name" : "Islamisches Kulturzentrum der Bosniaken in Berlin",
+        "name:bs" : "Islamski Kulturni Centar Bosnjaka u Berlinu",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "91",
+        "postcode" : "10963",
+        "street" : "Großbeerenstraße",
+        "suburb" : "Kreuzberg"
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "erg/islamisches-multikulturelles-zentrum-afrikanische-moschee",
+      "lat" : 52.499842,
+      "lon" : 13.38588,
+      "name" : "Islamisches Multikulturelles Zentrum (IMZ) / Afrikanische Moschee",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "ZMD"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "106",
+        "postcode" : "13359",
+        "street" : "Koloniestraße",
+        "suburb" : "Gesundbrunnen"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "node/7548667986",
+      "lat" : 52.562082,
+      "lon" : 13.38139,
+      "name" : "İmam Cafer Sadık Camii",
+      "osmId" : "node/7548667986",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/7548667986",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/7548667986"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "106",
+        "addr:postcode" : "13359",
+        "addr:street" : "Koloniestraße",
+        "addr:suburb" : "Gesundbrunnen",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "İmam Cafer Sadık Camii",
+        "name:ar" : "مسجد امام جعفر صادق",
+        "name:tr" : "İmam Cafer Sadık Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Imam Djafar Sadegh Moschee und Solidarität e.V.",
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "yes"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "14",
+        "postcode" : "13587",
+        "street" : "Streitstraße",
+        "suburb" : "Hakenfelde"
+      },
+      "district" : {
+        "bezirk" : "Spandau",
+        "ortsteil" : "Hakenfelde"
+      },
+      "id" : "erg/kardelen-kultur",
+      "lat" : 52.557971,
+      "lon" : 13.208511,
+      "name" : "Kardelen Kultur",
+      "note" : "Bildungsverein, in der Senatsstudie als Gebetsraum geführt",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "Hizmet"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "7",
+        "postcode" : "13089",
+        "street" : "Tiniusstraße",
+        "suburb" : "Heinersdorf"
+      },
+      "district" : {
+        "bezirk" : "Pankow",
+        "ortsteil" : "Heinersdorf"
+      },
+      "id" : "way/195012016",
+      "lat" : 52.572389,
+      "lon" : 13.430412,
+      "name" : "Khadija Moschee",
+      "osmId" : "way/195012016",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/195012016",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/195012016"
+        },
+        {
+          "id" : "relation/16213163",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/relation/16213163"
+        },
+        {
+          "id" : "Q328829",
+          "type" : "wikidata",
+          "url" : "https://www.wikidata.org/wiki/Q328829"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "7",
+        "addr:postcode" : "13089",
+        "addr:street" : "Tiniusstraße",
+        "addr:suburb" : "Heinersdorf",
+        "alt_name" : "Chadidscha Moschee",
+        "alt_name:ur" : "خدیجہ مسجد",
+        "amenity" : "place_of_worship",
+        "building" : "mosque",
+        "check_date" : "2025-09-19",
+        "contact:email" : "kontakt@khadija-moschee.de",
+        "contact:fax" : "+49 30 41746617",
+        "contact:phone" : "+49 30 4138546",
+        "denomination" : "ahmadiyya",
+        "name" : "Khadija Moschee",
+        "name:en" : "Khadija Mosque",
+        "name:ur" : "مسجد خدیجہ",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "type" : "site",
+        "website" : "https://khadija-moschee.de/",
+        "wheelchair" : "limited",
+        "wikidata" : "Q328829",
+        "wikimedia_commons" : "Category:Khadija-Moschee (Berlin)",
+        "wikipedia" : "en:Khadija Mosque"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "17",
+        "postcode" : "13629",
+        "street" : "Grammestraße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Spandau",
+        "ortsteil" : "Siemensstadt"
+      },
+      "id" : "way/42878084",
+      "lat" : 52.537617,
+      "lon" : 13.267054,
+      "name" : "Kocatepe Moschee",
+      "osmId" : "way/42878084",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/42878084",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/42878084"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "17",
+        "addr:postcode" : "13629",
+        "addr:street" : "Grammestraße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "mosque",
+        "name" : "Kocatepe Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "operator:wikidata" : "Q881198",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "12",
+        "postcode" : "13357",
+        "street" : "Badstraße",
+        "suburb" : "Gesundbrunnen"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "erg/kubik",
+      "lat" : 52.550525,
+      "lon" : 13.38516,
+      "name" : "Kubik",
+      "note" : "Bildungsverein, in der Senatsstudie als Gebetsraum geführt",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "Hizmet"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "55",
+        "postcode" : "10969",
+        "street" : "Oranienstraße",
+        "suburb" : "Kreuzberg"
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "erg/kulturakademie-m-b",
+      "lat" : 52.503411,
+      "lon" : 13.41196,
+      "name" : "Kulturakademie M&B",
+      "note" : "Bildungsverein, in der Senatsstudie als Gebetsraum geführt",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "Hizmet"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "79",
+        "postcode" : "13409",
+        "street" : "Friedrich-Wilhelm-Straße",
+        "suburb" : "Reinickendorf"
+      },
+      "district" : {
+        "bezirk" : "Reinickendorf",
+        "ortsteil" : "Reinickendorf"
+      },
+      "id" : "erg/kulturzentrum-der-afghanen-in-berlin",
+      "lat" : 52.569673,
+      "lon" : 13.364216,
+      "name" : "Kulturzentrum der Afghanen in Berlin",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IGS"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "96",
+        "postcode" : "13439",
+        "street" : "Quickborner Straße",
+        "suburb" : "Märkisches Viertel"
+      },
+      "district" : {
+        "bezirk" : "Reinickendorf",
+        "ortsteil" : "Märkisches Viertel"
+      },
+      "id" : "erg/lubars-camii",
+      "lat" : 52.606414,
+      "lon" : 13.364367,
+      "name" : "Lübars Camii",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "VIKZ"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : "112",
+        "postcode" : null,
+        "street" : "Alt-Moabit",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Moabit"
+      },
+      "id" : "node/12369577318",
+      "lat" : 52.524038,
+      "lon" : 13.351877,
+      "name" : "Mabet Camii - Moschee",
+      "osmId" : "node/12369577318",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/12369577318",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/12369577318"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:housenumber" : "112",
+        "addr:street" : "Alt-Moabit",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Mabet Camii - Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "website" : "https://berlinmabedcamii.webador.de"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "33",
+        "postcode" : "13347",
+        "street" : "Utrechter Straße",
+        "suburb" : "Wedding"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "erg/markaz-farhang-islami-kulturzentrum-der-afghanen-in-berlin",
+      "lat" : 52.550915,
+      "lon" : 13.360013,
+      "name" : "Markaz Farhang Islami – Kulturzentrum der Afghanen in Berlin",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "17",
+        "postcode" : "13347",
+        "street" : "Maxstraße",
+        "suburb" : "Wedding"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "erg/markaz-imam-al-mudjtabi",
+      "lat" : 52.55043,
+      "lon" : 13.361913,
+      "name" : "Markaz Imam al-Mudjtabi",
+      "note" : null,
+      "osmId" : "node/11381002618",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        },
+        {
+          "id" : "node/11381002618",
+          "note" : "in OSM nicht als Gebetsort eingetragen (amenity=community_centre)",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/11381002618"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IGS"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "65",
+        "postcode" : "13581",
+        "street" : "Seeburger Straße",
+        "suburb" : "Wilhelmstadt"
+      },
+      "district" : {
+        "bezirk" : "Spandau",
+        "ortsteil" : "Wilhelmstadt"
+      },
+      "id" : "node/2478866162",
+      "lat" : 52.526582,
+      "lon" : 13.183828,
+      "name" : "Markaz Rasulallah e.V.",
+      "osmId" : "node/2478866162",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/2478866162",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/2478866162"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "65",
+        "addr:postcode" : "13581",
+        "addr:street" : "Seeburger Straße",
+        "addr:suburb" : "Wilhelmstadt",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "denomination" : "shia",
+        "email" : "jenali1@hotmail.de",
+        "name" : "Markaz Rasulallah e.V.",
+        "name:ar" : "مسجد مركز رسول الله",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Islamische Gemeinschaft der schiitischen Gemeinden Deutschlands e.V. (IGS)",
+        "religion" : "muslim",
+        "short_name" : null,
+        "source" : "Geoportal Berlin / Hauskoordinaten;http://www.igs-deutschland.org/die-igs/moscheekarte"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "16",
+        "postcode" : "10997",
+        "street" : "Eisenbahnstraße",
+        "suburb" : "Kreuzberg"
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "erg/medreseti-nuriye",
+      "lat" : 52.503338,
+      "lon" : 13.433823,
+      "name" : "Medreseti Nuriye",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : "6",
+        "postcode" : null,
+        "street" : "Turiner Straße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "node/5969958074",
+      "lat" : 52.548928,
+      "lon" : 13.360158,
+      "name" : "Mehmed Zahid Kotku Tekkesi",
+      "osmId" : "node/5969958074",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5969958074",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5969958074"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:housenumber" : "6",
+        "addr:street" : "Turiner Straße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2026-01-03",
+        "name" : "Mehmed Zahid Kotku Tekkesi",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "no"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "41",
+        "postcode" : "12051",
+        "street" : "Glasower Straße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "erg/merkez-furkan",
+      "lat" : 52.464064,
+      "lon" : 13.434801,
+      "name" : "Merkez Furkan",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "node/13868651453",
+      "lat" : 52.541578,
+      "lon" : 13.345054,
+      "name" : "Mescid-Gebetsraum",
+      "osmId" : "node/13868651453",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/13868651453",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/13868651453"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Mescid-Gebetsraum",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "yes"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "72",
+        "postcode" : "13359",
+        "street" : "Soldiner Straße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Gesundbrunnen"
+      },
+      "id" : "node/7305754087",
+      "lat" : 52.559666,
+      "lon" : 13.382126,
+      "name" : "Mescidi Aksa Camii",
+      "osmId" : "node/7305754087",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/7305754087",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/7305754087"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "72",
+        "addr:postcode" : "13359",
+        "addr:street" : "Soldiner Straße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2025-02-12",
+        "name" : "Mescidi Aksa Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "operator:wikidata" : "Q881198",
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "yes"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "131-132",
+        "postcode" : "10999",
+        "street" : "Skalitzer Straße",
+        "suburb" : "Kreuzberg"
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "way/37739173",
+      "lat" : 52.499462,
+      "lon" : 13.420191,
+      "name" : "Mevlana-Moschee",
+      "osmId" : "way/37739173",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/37739173",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/37739173"
+        },
+        {
+          "id" : "Q1563269",
+          "type" : "wikidata",
+          "url" : "https://www.wikidata.org/wiki/Q1563269"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "131-132",
+        "addr:postcode" : "10999",
+        "addr:street" : "Skalitzer Straße",
+        "addr:suburb" : "Kreuzberg",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "yes",
+        "building:levels" : "3",
+        "name" : "Mevlana-Moschee",
+        "name:de" : "Mevlana-Moschee",
+        "name:fa" : "مسجد مولانا",
+        "name:ku" : "Mizgefta Mewlana",
+        "name:tr" : "Mevlana Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Mevlana Moschee e.V.",
+        "organisation" : "Islamische Föderation Berlin",
+        "religion" : "muslim",
+        "short_name" : null,
+        "wikidata" : "Q1563269",
+        "wikipedia" : "de:Mevlana-Moschee (Berlin)"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : "120",
+        "postcode" : null,
+        "street" : "Hermannstraße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/5980184803",
+      "lat" : 52.465622,
+      "lon" : 13.432142,
+      "name" : "Mimar Sinan Camii",
+      "osmId" : "node/5980184803",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5980184803",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5980184803"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:housenumber" : "120",
+        "addr:street" : "Hermannstraße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2025-09-03",
+        "name" : "Mimar Sinan Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "limited"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "194",
+        "postcode" : "12055",
+        "street" : "Karl-Marx-Straße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "erg/mizgefta-navenda-mezopotamya-moschee",
+      "lat" : 52.472881,
+      "lon" : 13.440858,
+      "name" : "Mizgefta Navenda / Mezopotamya Moschee",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : "5",
+        "postcode" : null,
+        "street" : "Goslarer Platz",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Charlottenburg-Wilmersdorf",
+        "ortsteil" : "Charlottenburg"
+      },
+      "id" : "node/5980162241",
+      "lat" : 52.524711,
+      "lon" : 13.313227,
+      "name" : "Moschee Al-Salam",
+      "osmId" : "node/5980162241",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5980162241",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5980162241"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:housenumber" : "5",
+        "addr:street" : "Goslarer Platz",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Moschee Al-Salam",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "52",
+        "postcode" : "13405",
+        "street" : "Meteorstraße",
+        "suburb" : "Reinickendorf"
+      },
+      "district" : {
+        "bezirk" : "Reinickendorf",
+        "ortsteil" : "Reinickendorf"
+      },
+      "id" : "erg/moschee-der-ahmadiyya-muslim-jamaat",
+      "lat" : 52.564093,
+      "lon" : 13.317617,
+      "name" : "Moschee der Ahmadiyya Muslim Jamaat (Meteorstraße)",
+      "note" : "Postleitzahl in der Quelle: 13045 (vermutlich Tippfehler, Meteorstraße liegt in 13405)",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "AMJ"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "75",
+        "postcode" : "10967",
+        "street" : "Kottbusser Damm",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/5980150601",
+      "lat" : 52.490513,
+      "lon" : 13.424027,
+      "name" : "Muradiye Camii - Türkisch-Islamischer Kulturverein e.V.",
+      "osmId" : "node/5980150601",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5980150601",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5980150601"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "75",
+        "addr:postcode" : "10967",
+        "addr:street" : "Kottbusser Damm",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2025-06-18",
+        "name" : "Muradiye Camii - Türkisch-Islamischer Kulturverein e.V.",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "operator:wikidata" : "Q881198",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "177",
+        "postcode" : "12051",
+        "street" : "Hermannstraße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/5976130396",
+      "lat" : 52.471592,
+      "lon" : 13.429387,
+      "name" : "Neukölln Camii",
+      "osmId" : "node/5976130396",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5976130396",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5976130396"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "177",
+        "addr:postcode" : "12051",
+        "addr:street" : "Hermannstraße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2025-09-11",
+        "name" : "Neukölln Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "limited"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "1-6",
+        "postcode" : "10999",
+        "street" : "Wiener Straße",
+        "suburb" : "Kreuzberg"
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "way/59876748",
+      "lat" : 52.498807,
+      "lon" : 13.426827,
+      "name" : "Omar-Ibn-Al-Khattab-Moschee",
+      "osmId" : "way/59876748",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/59876748",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/59876748"
+        },
+        {
+          "id" : "Q1430748",
+          "type" : "wikidata",
+          "url" : "https://www.wikidata.org/wiki/Q1430748"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "1-6",
+        "addr:postcode" : "10999",
+        "addr:street" : "Wiener Straße",
+        "addr:suburb" : "Kreuzberg",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "mosque",
+        "check_date" : "2025-11-01",
+        "construction_date" : "2004-06..2010",
+        "contact:website" : "http://www.ivwp.de",
+        "denomination" : "sunni",
+        "name" : "Omar-Ibn-Al-Khattab-Moschee",
+        "name:ar" : "مسجد عمر بن الخطاب",
+        "name:de" : "Omar-Ibn-Al-Khattab-Moschee",
+        "name:fa" : "مسجد عمر بن الخطاب",
+        "name:ku" : "Mizgefta Omer Îbnul Xettab",
+        "name:tr" : "Ömer İbnu’l Hattâb Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "AICP",
+        "religion" : "muslim",
+        "short_name" : null,
+        "start_date" : "2010",
+        "subdenomination" : "ahbash",
+        "website" : "http://www.ivwp.de/",
+        "wheelchair" : "yes",
+        "wikidata" : "Q1430748",
+        "wikimedia_commons" : "Category:Umar-Ibn-Al-Khattab-Moschee (Berlin)",
+        "wikipedia" : "de:Omar-Ibn-Al-Khattab-Moschee"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "110",
+        "postcode" : "12043",
+        "street" : "Richardstraße",
+        "suburb" : "Neukölln"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/2822957669",
+      "lat" : 52.478489,
+      "lon" : 13.438868,
+      "name" : "Oniki Imam Yolu/Weg der Zwölf Imame",
+      "osmId" : "node/2822957669",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/2822957669",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/2822957669"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "110",
+        "addr:postcode" : "12043",
+        "addr:street" : "Richardstraße",
+        "addr:suburb" : "Neukölln",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "denomination" : "shia",
+        "email" : "info@oniki-imam-yolu.com",
+        "name" : "Oniki Imam Yolu/Weg der Zwölf Imame",
+        "name:ar" : "مسجد طريقة الأئمة الاثني عشر (أليفيتشر كولترفيرين برلين أونيكي إمام يولو)",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Alevitischer Kulturverein Berlin e.V.",
+        "phone" : "+49 30 36463881",
+        "religion" : "muslim",
+        "short_name" : null,
+        "source" : "Geoportal Berlin / Hauskoordinaten;http://www.igs-deutschland.org/die-igs/moscheekarte",
+        "website" : "http://www.oniki-imam-yolu.com/"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "35",
+        "postcode" : "10963",
+        "street" : "Obentrautstraße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "node/5976101318",
+      "lat" : 52.49651,
+      "lon" : 13.385092,
+      "name" : "Orhan Gazi Camii",
+      "osmId" : "node/5976101318",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5976101318",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5976101318"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "35",
+        "addr:postcode" : "10963",
+        "addr:street" : "Obentrautstraße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Orhan Gazi Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "operator:wikidata" : "Q881198",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "27",
+        "postcode" : "14059",
+        "street" : "Nehringstraße",
+        "suburb" : "Charlottenburg"
+      },
+      "district" : {
+        "bezirk" : "Charlottenburg-Wilmersdorf",
+        "ortsteil" : "Charlottenburg"
+      },
+      "id" : "node/3834064759",
+      "lat" : 52.516049,
+      "lon" : 13.294271,
+      "name" : "Osman Gazi Camii",
+      "osmId" : "node/3834064759",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/3834064759",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/3834064759"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "27",
+        "addr:postcode" : "14059",
+        "addr:street" : "Nehringstraße",
+        "addr:suburb" : "Charlottenburg",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2026-09-12",
+        "denomination" : "sunni",
+        "name" : "Osman Gazi Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "operator:wikidata" : "Q881198",
+        "religion" : "muslim",
+        "short_name" : null,
+        "source" : "Geoportal Berlin / Hauskoordinaten"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "9",
+        "postcode" : "13409",
+        "street" : "Residenzstraße",
+        "suburb" : "Reinickendorf"
+      },
+      "district" : {
+        "bezirk" : "Reinickendorf",
+        "ortsteil" : "Reinickendorf"
+      },
+      "id" : "erg/pak-mohammad-moschee",
+      "lat" : 52.572347,
+      "lon" : 13.359508,
+      "name" : "Pak Mohammad Moschee",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Moabit"
+      },
+      "id" : "node/11642389897",
+      "lat" : 52.529874,
+      "lon" : 13.333813,
+      "name" : "Pak Muhammad Jama Moschee Berlin",
+      "osmId" : "node/11642389897",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/11642389897",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/11642389897"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Pak Muhammad Jama Moschee Berlin",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "36",
+        "postcode" : "12359",
+        "street" : "Möwenweg",
+        "suburb" : "Buckow"
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Buckow"
+      },
+      "id" : "erg/rudower-moschee",
+      "lat" : 52.440888,
+      "lon" : 13.459994,
+      "name" : "Rudower Moschee (Aziziye Camii Buckow)",
+      "note" : "Adresse laut IFB: Möwenweg 36-40; Senatsstudie: Aziziye Camii Buckow, Möwenweg 36–38",
+      "precision" : "Straße",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Verbandsseite",
+          "status" : "unbestätigt",
+          "title" : "Islamische Föderation in Berlin – Mitgliedsvereine",
+          "type" : "ergaenzung",
+          "url" : "https://www.if-berlin.de/mitgliedsvereine/"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IFB"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : "31",
+        "postcode" : null,
+        "street" : "Sophie-Charlotten-Straße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Charlottenburg-Wilmersdorf",
+        "ortsteil" : "Charlottenburg"
+      },
+      "id" : "node/5969997512",
+      "lat" : 52.51543,
+      "lon" : 13.287314,
+      "name" : "Seituna Moschee",
+      "osmId" : "node/5969997512",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5969997512",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5969997512"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:housenumber" : "31",
+        "addr:street" : "Sophie-Charlotten-Straße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Seituna Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "website" : "https://seituna-berlin.de/"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : "37",
+        "postcode" : null,
+        "street" : "Kurfürstenstraße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Tiergarten"
+      },
+      "id" : "node/5976092238",
+      "lat" : 52.500482,
+      "lon" : 13.360829,
+      "name" : "Semerkant Moschee",
+      "osmId" : "node/5976092238",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5976092238",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5976092238"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:housenumber" : "37",
+        "addr:street" : "Kurfürstenstraße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Semerkant Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "17",
+        "postcode" : "13585",
+        "street" : "Lynarstraße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Spandau",
+        "ortsteil" : "Spandau"
+      },
+      "id" : "node/5976087510",
+      "lat" : 52.54872,
+      "lon" : 13.202384,
+      "name" : "Spandau Yeni Camii",
+      "osmId" : "node/5976087510",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5976087510",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5976087510"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "17",
+        "addr:postcode" : "13585",
+        "addr:street" : "Lynarstraße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2026-11-03",
+        "name" : "Spandau Yeni Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "17A",
+        "postcode" : "13347",
+        "street" : "Amsterdamer Straße",
+        "suburb" : "Wedding"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "erg/sultan-abdulhamid-moschee",
+      "lat" : 52.55113,
+      "lon" : 13.356469,
+      "name" : "Sultan Abdulhamid Moschee",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IGMG"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Moabit"
+      },
+      "id" : "node/29040731",
+      "lat" : 52.534775,
+      "lon" : 13.358776,
+      "name" : "Sultan Ahmed Camii",
+      "osmId" : "node/29040731",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/29040731",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/29040731"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2026-08-17",
+        "name" : "Sultan Ahmed Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "yes"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "119",
+        "postcode" : "13349",
+        "street" : "Müllerstraße",
+        "suburb" : "Wedding"
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "node/7601365299",
+      "lat" : 52.554464,
+      "lon" : 13.344446,
+      "name" : "Sülemaniye Camii",
+      "osmId" : "node/7601365299",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/7601365299",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/7601365299"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "119",
+        "addr:postcode" : "13349",
+        "addr:street" : "Müllerstraße",
+        "addr:suburb" : "Wedding",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2025-05-12",
+        "name" : "Sülemaniye Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Kulturverein zur Integration und Bildung in Wedding e.V.",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "7",
+        "postcode" : "13509",
+        "street" : "Trettachzeile",
+        "suburb" : "Borsigwalde"
+      },
+      "district" : {
+        "bezirk" : "Reinickendorf",
+        "ortsteil" : "Borsigwalde"
+      },
+      "id" : "node/8739849517",
+      "lat" : 52.58698,
+      "lon" : 13.293489,
+      "name" : "Tegel Selimiye Camii",
+      "osmId" : "node/8739849517",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/8739849517",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/8739849517"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "7",
+        "addr:postcode" : "13509",
+        "addr:street" : "Trettachzeile",
+        "addr:suburb" : "Borsigwalde",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "contact:website" : "https://www.ditib-tegel-selimiye.de/",
+        "name" : "Tegel Selimiye Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "DİTİB - Tegel Selimiye Türkisch Islamische Gemeinde zu Tegel e.V.",
+        "operator:wikidata" : "Q881198",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "108",
+        "postcode" : "13581",
+        "street" : "Brunsbütteler Damm",
+        "suburb" : "Spandau"
+      },
+      "district" : {
+        "bezirk" : "Spandau",
+        "ortsteil" : "Spandau"
+      },
+      "id" : "erg/teiba-kulturzentrum-fur-bildung-und-verstandigung",
+      "lat" : 52.534596,
+      "lon" : 13.182203,
+      "name" : "Teiba – Kulturzentrum für Bildung und Verständigung",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Verbandsseite",
+          "status" : "unbestätigt",
+          "title" : "Islamische Föderation in Berlin – Mitgliedsvereine",
+          "type" : "ergaenzung",
+          "url" : "https://www.if-berlin.de/mitgliedsvereine/"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IFB"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : "179",
+        "postcode" : null,
+        "street" : "Karl-Marx-Straße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/5969944136",
+      "lat" : 52.474284,
+      "lon" : 13.440526,
+      "name" : "Tekke-i Kadiriyye Mescidi",
+      "osmId" : "node/5969944136",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5969944136",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5969944136"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:housenumber" : "179",
+        "addr:street" : "Karl-Marx-Straße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Tekke-i Kadiriyye Mescidi",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "19",
+        "postcode" : null,
+        "street" : "Adolfstraße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Mitte",
+        "ortsteil" : "Wedding"
+      },
+      "id" : "node/2303114808",
+      "lat" : 52.548596,
+      "lon" : 13.365672,
+      "name" : "Tevhid mescidi",
+      "osmId" : "node/2303114808",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/2303114808",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/2303114808"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "19",
+        "addr:street" : "Adolfstraße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2026-11-06",
+        "name" : "Tevhid mescidi",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "no"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Reinickendorf",
+        "ortsteil" : "Reinickendorf"
+      },
+      "id" : "node/7548668191",
+      "lat" : 52.564359,
+      "lon" : 13.370235,
+      "name" : "Turgut Alp Camii",
+      "osmId" : "node/7548668191",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/7548668191",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/7548668191"
+        },
+        {
+          "id" : "Q136304429",
+          "type" : "wikidata",
+          "url" : "https://www.wikidata.org/wiki/Q136304429"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2024-03-11",
+        "name" : "Turgut Alp Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null,
+        "wheelchair" : "no",
+        "wikidata" : "Q136304429"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "149",
+        "postcode" : "10999",
+        "street" : "Reichenberger Straße",
+        "suburb" : "Kreuzberg"
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "erg/turk-gures-kulubu",
+      "lat" : 52.497287,
+      "lon" : 13.425439,
+      "name" : "Türk Güres Kulübü",
+      "note" : "Ringerverein, in der Senatsstudie als Gebetsraum geführt",
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "DITIB"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "147",
+        "postcode" : "10999",
+        "street" : "Reichenberger Straße",
+        "suburb" : "Kreuzberg"
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "erg/vahdet-kulturverein",
+      "lat" : 52.497169,
+      "lon" : 13.425876,
+      "name" : "Vahdet Kulturverein",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Veröffentlichung einer Behörde",
+          "status" : "unbestätigt",
+          "title" : "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+          "type" : "ergaenzung",
+          "url" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {}
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "4",
+        "postcode" : "10967",
+        "street" : "Boppstraße",
+        "suburb" : "Kreuzberg"
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "erg/vakif-moschee",
+      "lat" : 52.49087,
+      "lon" : 13.421372,
+      "name" : "Vakif Moschee (Berlin Vakif Camii)",
+      "note" : null,
+      "precision" : "Hausnummer",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "checked" : "2026-12-22",
+          "kind" : "Verbandsseite",
+          "status" : "unbestätigt",
+          "title" : "Islamische Föderation in Berlin – Mitgliedsvereine",
+          "type" : "ergaenzung",
+          "url" : "https://www.if-berlin.de/mitgliedsvereine/"
+        }
+      ],
+      "status" : "unconfirmed",
+      "tags" : {
+        "operator_group" : "IFB"
+      }
+    },
+    {
+      "address" : {
+        "city" : null,
+        "housenumber" : null,
+        "postcode" : null,
+        "street" : null,
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Tempelhof-Schöneberg",
+        "ortsteil" : "Friedenau"
+      },
+      "id" : "node/3145126656",
+      "lat" : 52.4716,
+      "lon" : 13.336832,
+      "name" : "Valide Sultan Camii",
+      "osmId" : "node/3145126656",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/3145126656",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/3145126656"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2023-09-17",
+        "name" : "Valide Sultan Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Friedenauer Kulturverein zur Integration & Bildung e. V. in Berlin",
+        "religion" : "muslim",
+        "short_name" : null,
+        "source" : "survey",
+        "wheelchair" : "no"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "7/8",
+        "postcode" : "10713",
+        "street" : "Briennerstraße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Charlottenburg-Wilmersdorf",
+        "ortsteil" : "Wilmersdorf"
+      },
+      "id" : "way/30098331",
+      "lat" : 52.487508,
+      "lon" : 13.311537,
+      "name" : "Wilmersdorfer Moschee",
+      "osmId" : "way/30098331",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/30098331",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/30098331"
+        },
+        {
+          "id" : "Q238528",
+          "type" : "wikidata",
+          "url" : "https://www.wikidata.org/wiki/Q238528"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "alt_name" : "Ahmadiyya-Moschee",
+        "amenity" : "place_of_worship",
+        "building" : "mosque",
+        "building:colour" : "white",
+        "building:levels" : "3",
+        "building:material" : "plaster",
+        "capacity" : "400",
+        "check_date" : "2025-02-15",
+        "denomination" : "ahmadiyya",
+        "name" : "Wilmersdorfer Moschee",
+        "official_name" : null,
+        "old_name" : "Berliner Moschee",
+        "operator" : null,
+        "organisation" : "AAIIL Deutschland",
+        "religion" : "muslim",
+        "short_name" : null,
+        "start_date" : "1928-03-23",
+        "website" : "http://berlin.ahmadiyya.org/",
+        "wikidata" : "Q238528",
+        "wikipedia" : "de:Wilmersdorfer Moschee",
+        "year_of_construction" : "1924..1928"
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "58",
+        "postcode" : "12043",
+        "street" : "Karl-Marx-Straße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "node/5976073569",
+      "lat" : 52.482735,
+      "lon" : 13.431736,
+      "name" : "Xhamia Isa Beuy Moschee",
+      "osmId" : "node/5976073569",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/5976073569",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/5976073569"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "58",
+        "addr:postcode" : "12043",
+        "addr:street" : "Karl-Marx-Straße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "name" : "Xhamia Isa Beuy Moschee",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "12",
+        "postcode" : "10999",
+        "street" : "Wiener Straße",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "ortsteil" : "Kreuzberg"
+      },
+      "id" : "node/4879970440",
+      "lat" : 52.498362,
+      "lon" : 13.428331,
+      "name" : "Zentralmoschee",
+      "osmId" : "node/4879970440",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "node/4879970440",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/node/4879970440"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:housenumber" : "12",
+        "addr:postcode" : "10999",
+        "addr:street" : "Wiener Straße",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "check_date" : "2026-07-24",
+        "name" : "Zentralmoschee",
+        "name:tr" : "Merkez Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : "Türkisch-Islamische Union der Anstalt für Religion",
+        "operator:wikidata" : "Q881198",
+        "religion" : "muslim",
+        "short_name" : null
+      }
+    },
+    {
+      "address" : {
+        "city" : "Berlin",
+        "housenumber" : "128",
+        "postcode" : "10965",
+        "street" : "Columbiadamm",
+        "suburb" : null
+      },
+      "district" : {
+        "bezirk" : "Neukölln",
+        "ortsteil" : "Neukölln"
+      },
+      "id" : "way/30900412",
+      "lat" : 52.481473,
+      "lon" : 13.409583,
+      "name" : "Şehitlik-Moschee",
+      "osmId" : "way/30900412",
+      "religion" : "muslim",
+      "sources" : [
+        {
+          "id" : "way/30900412",
+          "type" : "osm",
+          "url" : "https://www.openstreetmap.org/way/30900412"
+        },
+        {
+          "id" : "Q388677",
+          "type" : "wikidata",
+          "url" : "https://www.wikidata.org/wiki/Q388677"
+        }
+      ],
+      "status" : "confirmed",
+      "tags" : {
+        "addr:city" : "Berlin",
+        "addr:country" : "DE",
+        "addr:housenumber" : "128",
+        "addr:postcode" : "10965",
+        "addr:street" : "Columbiadamm",
+        "alt_name" : null,
+        "amenity" : "place_of_worship",
+        "building" : "mosque",
+        "building:levels" : "3",
+        "check_date" : "2025-09-20",
+        "contact:phone" : "+49 30 6921118",
+        "contact:website" : "http://www.sehitlik-camii.de/",
+        "denomination" : "sunni",
+        "height" : "37.1",
+        "name" : "Şehitlik-Moschee",
+        "name:de" : "Şehitlik-Moschee",
+        "name:tr" : "Berlin Türk Şehitlik Camii",
+        "official_name" : null,
+        "old_name" : null,
+        "operator" : null,
+        "operator:wikidata" : "Q881198",
+        "religion" : "muslim",
+        "short_name" : null,
+        "start_date" : "2005",
+        "website" : "http://www.sehitlik-camii.de/",
+        "wheelchair" : "no",
+        "wikidata" : "Q388677",
+        "wikimedia_commons" : "Category:Şehitlik-Moschee (Berlin)",
+        "wikipedia" : "de:Şehitlik-Moschee"
+      }
+    }
+  ],
+  "religions" : [
+    "muslim"
+  ],
+  "sourceUrl" : "https://www.openstreetmap.org/copyright",
+  "sources" : {
+    "ergaenzung" : {
+      "name" : "Eigene Ergänzungsliste aus Originalquellen",
+      "url" : ""
+    },
+    "osm" : {
+      "license" : "ODbL 1.0",
+      "name" : "OpenStreetMap",
+      "url" : "https://www.openstreetmap.org/copyright"
+    },
+    "wikidata" : {
+      "license" : "CC0 1.0",
+      "name" : "Wikidata",
+      "url" : "https://www.wikidata.org/"
+    }
+  }
+}

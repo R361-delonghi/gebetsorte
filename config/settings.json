@@ -1,0 +1,322 @@
+{
+  "_hinweis": "Zentrale Einstellungen. Neue Städte unter 'cities', neue Religionen unter 'religions' eintragen und 'enabled' auf true setzen. Danach: perl scripts/update-data.pl",
+  "defaultCity": "berlin",
+  "defaultLanguage": "de",
+  "languages": [
+    "de"
+  ],
+  "cities": [
+    {
+      "id": "berlin",
+      "enabled": true,
+      "osmArea": {
+        "name": "Berlin",
+        "admin_level": "4"
+      },
+      "districtLevels": {
+        "bezirk": "9",
+        "ortsteil": "10"
+      },
+      "center": [
+        52.5163,
+        13.3777
+      ],
+      "zoom": 11,
+      "wikidata": {
+        "item": "Q64",
+        "bbox": [
+          13.08,
+          52.33,
+          13.77,
+          52.68
+        ]
+      }
+    },
+    {
+      "id": "hamburg",
+      "enabled": false,
+      "osmArea": {
+        "name": "Hamburg",
+        "admin_level": "4"
+      },
+      "districtLevels": {
+        "bezirk": "9",
+        "ortsteil": "10"
+      },
+      "center": [
+        53.5511,
+        9.9937
+      ],
+      "zoom": 11,
+      "wikidata": {
+        "item": "Q1055",
+        "bbox": [
+          9.72,
+          53.39,
+          10.33,
+          53.74
+        ]
+      }
+    }
+  ],
+  "religions": [
+    {
+      "id": "muslim",
+      "enabled": true,
+      "osm": {
+        "religion": "muslim"
+      },
+      "color": "#2f6f5e",
+      "prayerTimes": true,
+      "search": {
+        "buildingValues": [
+          "mosque"
+        ],
+        "nameWords": [
+          "Moschee",
+          "Mosque",
+          "Camii",
+          "Cami",
+          "Mescid",
+          "Masjid",
+          "Masdschid",
+          "Islamisch",
+          "Islamic",
+          "Muslim",
+          "Gebetsraum"
+        ],
+        "wholeWordOnly": [
+          "Cami"
+        ],
+        "wikidataClasses": [
+          "Q32815"
+        ]
+      }
+    },
+    {
+      "id": "christian",
+      "enabled": false,
+      "osm": {
+        "religion": "christian"
+      },
+      "color": "#4a5f8a",
+      "prayerTimes": false,
+      "search": {
+        "buildingValues": [
+          "church",
+          "chapel",
+          "cathedral"
+        ],
+        "nameWords": [
+          "Kirche",
+          "Kapelle"
+        ],
+        "wholeWordOnly": [],
+        "wikidataClasses": [
+          "Q16970"
+        ]
+      }
+    },
+    {
+      "id": "jewish",
+      "enabled": false,
+      "osm": {
+        "religion": "jewish"
+      },
+      "color": "#7a5a2f",
+      "prayerTimes": false,
+      "search": {
+        "buildingValues": [
+          "synagogue"
+        ],
+        "nameWords": [
+          "Synagoge",
+          "Synagogue"
+        ],
+        "wholeWordOnly": [],
+        "wikidataClasses": [
+          "Q34627"
+        ]
+      }
+    },
+    {
+      "id": "buddhist",
+      "enabled": false,
+      "osm": {
+        "religion": "buddhist"
+      },
+      "color": "#a0632a",
+      "prayerTimes": false,
+      "search": {
+        "buildingValues": [
+          "temple"
+        ],
+        "nameWords": [
+          "Buddhist",
+          "Pagode",
+          "Dharma"
+        ],
+        "wholeWordOnly": [],
+        "wikidataClasses": [
+          "Q5393308"
+        ]
+      }
+    },
+    {
+      "id": "hindu",
+      "enabled": false,
+      "osm": {
+        "religion": "hindu"
+      },
+      "color": "#a3482f",
+      "prayerTimes": false,
+      "search": {
+        "buildingValues": [
+          "temple"
+        ],
+        "nameWords": [
+          "Hindu",
+          "Mandir"
+        ],
+        "wholeWordOnly": [],
+        "wikidataClasses": [
+          "Q842402"
+        ]
+      }
+    },
+    {
+      "id": "sikh",
+      "enabled": false,
+      "osm": {
+        "religion": "sikh"
+      },
+      "color": "#5e4a8a",
+      "prayerTimes": false,
+      "search": {
+        "buildingValues": [
+          "temple"
+        ],
+        "nameWords": [
+          "Gurdwara",
+          "Gurudwara",
+          "Sikh"
+        ],
+        "wholeWordOnly": [],
+        "wikidataClasses": [
+          "Q1457853"
+        ]
+      }
+    }
+  ],
+  "features": [
+    {
+      "id": "wheelchair",
+      "tags": [
+        "wheelchair"
+      ],
+      "values": {
+        "yes": "yes",
+        "designated": "yes",
+        "limited": "limited",
+        "no": "no"
+      }
+    },
+    {
+      "id": "women",
+      "tags": [
+        "female",
+        "women",
+        "prayer_room:female",
+        "women_section"
+      ],
+      "values": {
+        "yes": "yes",
+        "separate": "yes",
+        "no": "no"
+      },
+      "religions": [
+        "muslim"
+      ]
+    },
+    {
+      "id": "friday",
+      "tags": [
+        "friday_prayer",
+        "jumuah",
+        "jumua"
+      ],
+      "values": {
+        "yes": "yes",
+        "no": "no"
+      },
+      "religions": [
+        "muslim"
+      ]
+    },
+    {
+      "id": "toilets",
+      "tags": [
+        "toilets"
+      ],
+      "values": {
+        "yes": "yes",
+        "no": "no"
+      }
+    },
+    {
+      "id": "wheelchairToilets",
+      "tags": [
+        "toilets:wheelchair"
+      ],
+      "values": {
+        "yes": "yes",
+        "no": "no"
+      }
+    }
+  ],
+  "prayerTimes": {
+    "defaultMethod": "MuslimWorldLeague",
+    "methods": [
+      "MuslimWorldLeague",
+      "Turkey",
+      "Egyptian",
+      "Karachi",
+      "UmmAlQura",
+      "Dubai",
+      "Qatar",
+      "Kuwait",
+      "MoonsightingCommittee",
+      "NorthAmerica",
+      "Singapore",
+      "Tehran"
+    ],
+    "defaultMadhab": "Shafi",
+    "highLatitudeRule": "SeventhOfTheNight"
+  },
+  "overpass": {
+    "endpoints": [
+      "https://overpass.kumi.systems/api/interpreter",
+      "https://overpass-api.de/api/interpreter",
+      "https://maps.mail.ru/osm/tools/overpass/api/interpreter",
+      "https://overpass.private.coffee/api/interpreter"
+    ],
+    "userAgent": "gebetsorte-app/1.0 (local data update script)"
+  },
+  "supplements": {
+    "file": "ergaenzungen.json",
+    "hints": "hinweise.txt"
+  },
+  "wikidata": {
+    "endpoint": "https://query.wikidata.org/sparql",
+    "userAgent": "gebetsorte-app/1.0 (local data update script)"
+  },
+  "nominatim": {
+    "endpoint": "https://nominatim.openstreetmap.org/search",
+    "userAgent": "gebetsorte-app/1.0 (local data update script)",
+    "minIntervalSeconds": 1.1
+  },
+  "merge": {
+    "maxDistanceMeters": 50,
+    "sameNameMaxDistanceMeters": 1500
+  }
+}

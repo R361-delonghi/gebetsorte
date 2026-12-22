@@ -1,0 +1,954 @@
+{
+  "entfallenGegenueberVorher" : [],
+  "ergaenzungen" : {
+    "angereichert" : [
+      {
+        "id" : "erg/as-sahaba-moschee",
+        "mit" : "wikidata/Q24237616",
+        "mitName" : "As-Sahaba-Moschee",
+        "name" : "As-Sahaba-Moschee"
+      }
+    ],
+    "inOsmAndersEingetragen" : [
+      {
+        "id" : "erg/arresalah-moschee",
+        "name" : "Arresalah Moschee",
+        "osm" : "node/2477352558",
+        "osmName" : "Arressalah, Gesellschaft zur Förderung des Koran und Arabisch-Unterrichts",
+        "osmTag" : "office=association"
+      },
+      {
+        "id" : "erg/dzemat-ikre-berlin-bosniakische-gemeinde-ikre-berlin",
+        "name" : "Dzemat Ikre Berlin / Bosniakische Gemeinde Ikre Berlin",
+        "osm" : "node/5433698122",
+        "osmName" : "Bosniakische Gemeinde IKRE Berlin e.V.",
+        "osmTag" : "amenity=community_centre"
+      },
+      {
+        "id" : "erg/markaz-imam-al-mudjtabi",
+        "name" : "Markaz Imam al-Mudjtabi",
+        "osm" : "node/11381002618",
+        "osmName" : "Al Mougtaba",
+        "osmTag" : "amenity=community_centre"
+      }
+    ],
+    "neu" : [
+      {
+        "adresse" : "Leykestraße 4, 12053",
+        "bezirk" : "Neukölln",
+        "id" : "erg/afrikanische-islamische-moschee",
+        "name" : "Afrikanische Islamische Moschee",
+        "ortsteil" : "Neukölln",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Perleberger Straße 17, 10557",
+        "bezirk" : "Mitte",
+        "id" : "erg/al-hassanein",
+        "name" : "Al-Hassanein",
+        "ortsteil" : "Moabit",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Flughafenstraße 79, 12049",
+        "bezirk" : "Neukölln",
+        "id" : "erg/al-irschad-marqaz-al-qaem",
+        "name" : "Al-Irschad / Marqaz Al-Qaem",
+        "ortsteil" : "Neukölln",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Kienitzer Straße 98, 12043",
+        "bezirk" : "Neukölln",
+        "id" : "erg/al-mustafa-moschee",
+        "name" : "Al-Mustafa Moschee",
+        "ortsteil" : "Neukölln",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Brunnenstraße 70, 13355",
+        "bezirk" : "Mitte",
+        "id" : "erg/arresalah-moschee",
+        "name" : "Arresalah Moschee",
+        "ortsteil" : "Gesundbrunnen",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Großbeerenstraße 64, 10963",
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "id" : "erg/az-zahraa-versammlung",
+        "name" : "Az-Zahraa Versammlung",
+        "ortsteil" : "Kreuzberg",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Lindower Straße 18, 13347",
+        "bezirk" : "Mitte",
+        "id" : "erg/bayezid-camii",
+        "name" : "Bayezid Camii",
+        "ortsteil" : "Wedding",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Buttmannstraße 17, 13357",
+        "bezirk" : "Mitte",
+        "id" : "erg/bengalisch-islamisches-kulturzentrum-masjid-al-ummah",
+        "name" : "Bengalisch-islamisches Kulturzentrum / Masjid Al-Ummah",
+        "ortsteil" : "Gesundbrunnen",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Meteorstraße 30, 13405",
+        "bezirk" : "Reinickendorf",
+        "id" : "erg/dzemat-ikre-berlin-bosniakische-gemeinde-ikre-berlin",
+        "name" : "Dzemat Ikre Berlin / Bosniakische Gemeinde Ikre Berlin",
+        "ortsteil" : "Reinickendorf",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Tempelhofer Damm 2, 12101",
+        "bezirk" : "Tempelhof-Schöneberg",
+        "id" : "erg/elite-bildung",
+        "name" : "Elite Bildung",
+        "ortsteil" : "Tempelhof",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Oranienstraße 189, 10999",
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "id" : "erg/ertugrul-gazi-camii",
+        "name" : "Ertuğrul Gazi Camii",
+        "ortsteil" : "Kreuzberg",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Riemannstraße 26, 10961",
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "id" : "erg/hasan-basri-moschee",
+        "name" : "Hasan-Basri-Moschee",
+        "ortsteil" : "Kreuzberg",
+        "quelle" : "https://www.if-berlin.de/mitgliedsvereine/"
+      },
+      {
+        "adresse" : "Rathenower Straße 16, 10559",
+        "bezirk" : "Mitte",
+        "id" : "erg/haus-der-weisheit-darul-hikma",
+        "name" : "Haus der Weisheit / Darul Hikma",
+        "ortsteil" : "Moabit",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Waldstraße 57, 10551",
+        "bezirk" : "Mitte",
+        "id" : "erg/haus-der-weisheit-darul-hikma-waldstrasse",
+        "name" : "Haus der Weisheit / Darul Hikma (Waldstraße)",
+        "ortsteil" : "Moabit",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Neuendorfer Straße 101, 13585",
+        "bezirk" : "Spandau",
+        "id" : "erg/hoca-ahmet-yesevi-camii",
+        "name" : "Hoca Ahmet Yesevi Camii",
+        "ortsteil" : "Spandau",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Müllerstraße 47A, 13349",
+        "bezirk" : "Mitte",
+        "id" : "erg/idara-minhaj-ul-quran-pakistanisches-kulturzentrum",
+        "name" : "Idara Minhaj-ul-Quran / Pakistanisches Kulturzentrum",
+        "ortsteil" : "Wedding",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Köpenicker Straße 184, 12355",
+        "bezirk" : "Neukölln",
+        "id" : "erg/institut-fur-islamische-information",
+        "name" : "Institut für Islamische Information (I-ISIN)",
+        "ortsteil" : "Rudow",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Ordensmeisterstraße 5, 12099",
+        "bezirk" : "Tempelhof-Schöneberg",
+        "id" : "erg/islamische-gemeinde-der-iraner-in-berlin-brandenburg",
+        "name" : "Islamische Gemeinde der Iraner in Berlin-Brandenburg",
+        "ortsteil" : "Tempelhof",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Finowstraße 27, 12045",
+        "bezirk" : "Neukölln",
+        "id" : "erg/islamisches-kultur-und-erziehungszentrum",
+        "name" : "Islamisches Kultur- und Erziehungszentrum",
+        "ortsteil" : "Neukölln",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Großbeerenstraße 91, 10963",
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "id" : "erg/islamisches-multikulturelles-zentrum-afrikanische-moschee",
+        "name" : "Islamisches Multikulturelles Zentrum (IMZ) / Afrikanische Moschee",
+        "ortsteil" : "Kreuzberg",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Streitstraße 14, 13587",
+        "bezirk" : "Spandau",
+        "id" : "erg/kardelen-kultur",
+        "name" : "Kardelen Kultur",
+        "ortsteil" : "Hakenfelde",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Badstraße 12, 13357",
+        "bezirk" : "Mitte",
+        "id" : "erg/kubik",
+        "name" : "Kubik",
+        "ortsteil" : "Gesundbrunnen",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Oranienstraße 55, 10969",
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "id" : "erg/kulturakademie-m-b",
+        "name" : "Kulturakademie M&B",
+        "ortsteil" : "Kreuzberg",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Friedrich-Wilhelm-Straße 79, 13409",
+        "bezirk" : "Reinickendorf",
+        "id" : "erg/kulturzentrum-der-afghanen-in-berlin",
+        "name" : "Kulturzentrum der Afghanen in Berlin",
+        "ortsteil" : "Reinickendorf",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Quickborner Straße 96, 13439",
+        "bezirk" : "Reinickendorf",
+        "id" : "erg/lubars-camii",
+        "name" : "Lübars Camii",
+        "ortsteil" : "Märkisches Viertel",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Utrechter Straße 33, 13347",
+        "bezirk" : "Mitte",
+        "id" : "erg/markaz-farhang-islami-kulturzentrum-der-afghanen-in-berlin",
+        "name" : "Markaz Farhang Islami – Kulturzentrum der Afghanen in Berlin",
+        "ortsteil" : "Wedding",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Maxstraße 17, 13347",
+        "bezirk" : "Mitte",
+        "id" : "erg/markaz-imam-al-mudjtabi",
+        "name" : "Markaz Imam al-Mudjtabi",
+        "ortsteil" : "Wedding",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Eisenbahnstraße 16, 10997",
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "id" : "erg/medreseti-nuriye",
+        "name" : "Medreseti Nuriye",
+        "ortsteil" : "Kreuzberg",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Glasower Straße 41, 12051",
+        "bezirk" : "Neukölln",
+        "id" : "erg/merkez-furkan",
+        "name" : "Merkez Furkan",
+        "ortsteil" : "Neukölln",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Karl-Marx-Straße 194, 12055",
+        "bezirk" : "Neukölln",
+        "id" : "erg/mizgefta-navenda-mezopotamya-moschee",
+        "name" : "Mizgefta Navenda / Mezopotamya Moschee",
+        "ortsteil" : "Neukölln",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Meteorstraße 52, 13405",
+        "bezirk" : "Reinickendorf",
+        "id" : "erg/moschee-der-ahmadiyya-muslim-jamaat",
+        "name" : "Moschee der Ahmadiyya Muslim Jamaat (Meteorstraße)",
+        "ortsteil" : "Reinickendorf",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Residenzstraße 9, 13409",
+        "bezirk" : "Reinickendorf",
+        "id" : "erg/pak-mohammad-moschee",
+        "name" : "Pak Mohammad Moschee",
+        "ortsteil" : "Reinickendorf",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Möwenweg 36, 12359",
+        "bezirk" : "Neukölln",
+        "id" : "erg/rudower-moschee",
+        "name" : "Rudower Moschee (Aziziye Camii Buckow)",
+        "ortsteil" : "Buckow",
+        "quelle" : "https://www.if-berlin.de/mitgliedsvereine/"
+      },
+      {
+        "adresse" : "Amsterdamer Straße 17A, 13347",
+        "bezirk" : "Mitte",
+        "id" : "erg/sultan-abdulhamid-moschee",
+        "name" : "Sultan Abdulhamid Moschee",
+        "ortsteil" : "Wedding",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Brunsbütteler Damm 108, 13581",
+        "bezirk" : "Spandau",
+        "id" : "erg/teiba-kulturzentrum-fur-bildung-und-verstandigung",
+        "name" : "Teiba – Kulturzentrum für Bildung und Verständigung",
+        "ortsteil" : "Spandau",
+        "quelle" : "https://www.if-berlin.de/mitgliedsvereine/"
+      },
+      {
+        "adresse" : "Reichenberger Straße 149, 10999",
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "id" : "erg/turk-gures-kulubu",
+        "name" : "Türk Güres Kulübü",
+        "ortsteil" : "Kreuzberg",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Reichenberger Straße 147, 10999",
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "id" : "erg/vahdet-kulturverein",
+        "name" : "Vahdet Kulturverein",
+        "ortsteil" : "Kreuzberg",
+        "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      {
+        "adresse" : "Boppstraße 4, 10967",
+        "bezirk" : "Friedrichshain-Kreuzberg",
+        "id" : "erg/vakif-moschee",
+        "name" : "Vakif Moschee (Berlin Vakif Camii)",
+        "ortsteil" : "Kreuzberg",
+        "quelle" : "https://www.if-berlin.de/mitgliedsvereine/"
+      }
+    ],
+    "schonVorhanden" : [],
+    "uebersprungen" : []
+  },
+  "erstellt" : "2026-12-22T14:22:09",
+  "jetzt" : 106,
+  "nachBezirk" : {
+    "Charlottenburg-Wilmersdorf" : {
+      "osm" : 5
+    },
+    "Friedrichshain-Kreuzberg" : {
+      "ergaenzung" : 9,
+      "osm" : 8
+    },
+    "Mitte" : {
+      "ergaenzung" : 11,
+      "osm" : 21,
+      "wikidata" : 1
+    },
+    "Neukölln" : {
+      "ergaenzung" : 8,
+      "osm" : 16
+    },
+    "Pankow" : {
+      "osm" : 1
+    },
+    "Reinickendorf" : {
+      "ergaenzung" : 5,
+      "osm" : 5
+    },
+    "Spandau" : {
+      "ergaenzung" : 3,
+      "osm" : 4
+    },
+    "Tempelhof-Schöneberg" : {
+      "ergaenzung" : 2,
+      "osm" : 7
+    }
+  },
+  "nachHauptquelle" : {
+    "ergaenzung" : 38,
+    "osm" : 67,
+    "wikidata" : 1
+  },
+  "neuGegenueberVorher" : [
+    {
+      "adresse" : "Leykestraße 4, 12053",
+      "bezirk" : "Neukölln",
+      "id" : "erg/afrikanische-islamische-moschee",
+      "name" : "Afrikanische Islamische Moschee",
+      "ortsteil" : "Neukölln",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Perleberger Straße 17, 10557",
+      "bezirk" : "Mitte",
+      "id" : "erg/al-hassanein",
+      "name" : "Al-Hassanein",
+      "ortsteil" : "Moabit",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Flughafenstraße 79, 12049",
+      "bezirk" : "Neukölln",
+      "id" : "erg/al-irschad-marqaz-al-qaem",
+      "name" : "Al-Irschad / Marqaz Al-Qaem",
+      "ortsteil" : "Neukölln",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Kienitzer Straße 98, 12043",
+      "bezirk" : "Neukölln",
+      "id" : "erg/al-mustafa-moschee",
+      "name" : "Al-Mustafa Moschee",
+      "ortsteil" : "Neukölln",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Brunnenstraße 70, 13355",
+      "bezirk" : "Mitte",
+      "id" : "erg/arresalah-moschee",
+      "name" : "Arresalah Moschee",
+      "ortsteil" : "Gesundbrunnen",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Torfstraße 14, 13353",
+      "bezirk" : "Mitte",
+      "id" : "wikidata/Q24237616",
+      "name" : "As-Sahaba-Moschee",
+      "ortsteil" : "Wedding",
+      "quelle" : "https://www.wikidata.org/wiki/Q24237616"
+    },
+    {
+      "adresse" : "Großbeerenstraße 64, 10963",
+      "bezirk" : "Friedrichshain-Kreuzberg",
+      "id" : "erg/az-zahraa-versammlung",
+      "name" : "Az-Zahraa Versammlung",
+      "ortsteil" : "Kreuzberg",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Lindower Straße 18, 13347",
+      "bezirk" : "Mitte",
+      "id" : "erg/bayezid-camii",
+      "name" : "Bayezid Camii",
+      "ortsteil" : "Wedding",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Buttmannstraße 17, 13357",
+      "bezirk" : "Mitte",
+      "id" : "erg/bengalisch-islamisches-kulturzentrum-masjid-al-ummah",
+      "name" : "Bengalisch-islamisches Kulturzentrum / Masjid Al-Ummah",
+      "ortsteil" : "Gesundbrunnen",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Meteorstraße 30, 13405",
+      "bezirk" : "Reinickendorf",
+      "id" : "erg/dzemat-ikre-berlin-bosniakische-gemeinde-ikre-berlin",
+      "name" : "Dzemat Ikre Berlin / Bosniakische Gemeinde Ikre Berlin",
+      "ortsteil" : "Reinickendorf",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Tempelhofer Damm 2, 12101",
+      "bezirk" : "Tempelhof-Schöneberg",
+      "id" : "erg/elite-bildung",
+      "name" : "Elite Bildung",
+      "ortsteil" : "Tempelhof",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Oranienstraße 189, 10999",
+      "bezirk" : "Friedrichshain-Kreuzberg",
+      "id" : "erg/ertugrul-gazi-camii",
+      "name" : "Ertuğrul Gazi Camii",
+      "ortsteil" : "Kreuzberg",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Riemannstraße 26, 10961",
+      "bezirk" : "Friedrichshain-Kreuzberg",
+      "id" : "erg/hasan-basri-moschee",
+      "name" : "Hasan-Basri-Moschee",
+      "ortsteil" : "Kreuzberg",
+      "quelle" : "https://www.if-berlin.de/mitgliedsvereine/"
+    },
+    {
+      "adresse" : "Rathenower Straße 16, 10559",
+      "bezirk" : "Mitte",
+      "id" : "erg/haus-der-weisheit-darul-hikma",
+      "name" : "Haus der Weisheit / Darul Hikma",
+      "ortsteil" : "Moabit",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Waldstraße 57, 10551",
+      "bezirk" : "Mitte",
+      "id" : "erg/haus-der-weisheit-darul-hikma-waldstrasse",
+      "name" : "Haus der Weisheit / Darul Hikma (Waldstraße)",
+      "ortsteil" : "Moabit",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Neuendorfer Straße 101, 13585",
+      "bezirk" : "Spandau",
+      "id" : "erg/hoca-ahmet-yesevi-camii",
+      "name" : "Hoca Ahmet Yesevi Camii",
+      "ortsteil" : "Spandau",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Müllerstraße 47A, 13349",
+      "bezirk" : "Mitte",
+      "id" : "erg/idara-minhaj-ul-quran-pakistanisches-kulturzentrum",
+      "name" : "Idara Minhaj-ul-Quran / Pakistanisches Kulturzentrum",
+      "ortsteil" : "Wedding",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Köpenicker Straße 184, 12355",
+      "bezirk" : "Neukölln",
+      "id" : "erg/institut-fur-islamische-information",
+      "name" : "Institut für Islamische Information (I-ISIN)",
+      "ortsteil" : "Rudow",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Ordensmeisterstraße 5, 12099",
+      "bezirk" : "Tempelhof-Schöneberg",
+      "id" : "erg/islamische-gemeinde-der-iraner-in-berlin-brandenburg",
+      "name" : "Islamische Gemeinde der Iraner in Berlin-Brandenburg",
+      "ortsteil" : "Tempelhof",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Finowstraße 27, 12045",
+      "bezirk" : "Neukölln",
+      "id" : "erg/islamisches-kultur-und-erziehungszentrum",
+      "name" : "Islamisches Kultur- und Erziehungszentrum",
+      "ortsteil" : "Neukölln",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Großbeerenstraße 91, 10963",
+      "bezirk" : "Friedrichshain-Kreuzberg",
+      "id" : "erg/islamisches-multikulturelles-zentrum-afrikanische-moschee",
+      "name" : "Islamisches Multikulturelles Zentrum (IMZ) / Afrikanische Moschee",
+      "ortsteil" : "Kreuzberg",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Streitstraße 14, 13587",
+      "bezirk" : "Spandau",
+      "id" : "erg/kardelen-kultur",
+      "name" : "Kardelen Kultur",
+      "ortsteil" : "Hakenfelde",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Badstraße 12, 13357",
+      "bezirk" : "Mitte",
+      "id" : "erg/kubik",
+      "name" : "Kubik",
+      "ortsteil" : "Gesundbrunnen",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Oranienstraße 55, 10969",
+      "bezirk" : "Friedrichshain-Kreuzberg",
+      "id" : "erg/kulturakademie-m-b",
+      "name" : "Kulturakademie M&B",
+      "ortsteil" : "Kreuzberg",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Friedrich-Wilhelm-Straße 79, 13409",
+      "bezirk" : "Reinickendorf",
+      "id" : "erg/kulturzentrum-der-afghanen-in-berlin",
+      "name" : "Kulturzentrum der Afghanen in Berlin",
+      "ortsteil" : "Reinickendorf",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Quickborner Straße 96, 13439",
+      "bezirk" : "Reinickendorf",
+      "id" : "erg/lubars-camii",
+      "name" : "Lübars Camii",
+      "ortsteil" : "Märkisches Viertel",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Utrechter Straße 33, 13347",
+      "bezirk" : "Mitte",
+      "id" : "erg/markaz-farhang-islami-kulturzentrum-der-afghanen-in-berlin",
+      "name" : "Markaz Farhang Islami – Kulturzentrum der Afghanen in Berlin",
+      "ortsteil" : "Wedding",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Maxstraße 17, 13347",
+      "bezirk" : "Mitte",
+      "id" : "erg/markaz-imam-al-mudjtabi",
+      "name" : "Markaz Imam al-Mudjtabi",
+      "ortsteil" : "Wedding",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Eisenbahnstraße 16, 10997",
+      "bezirk" : "Friedrichshain-Kreuzberg",
+      "id" : "erg/medreseti-nuriye",
+      "name" : "Medreseti Nuriye",
+      "ortsteil" : "Kreuzberg",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Glasower Straße 41, 12051",
+      "bezirk" : "Neukölln",
+      "id" : "erg/merkez-furkan",
+      "name" : "Merkez Furkan",
+      "ortsteil" : "Neukölln",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Karl-Marx-Straße 194, 12055",
+      "bezirk" : "Neukölln",
+      "id" : "erg/mizgefta-navenda-mezopotamya-moschee",
+      "name" : "Mizgefta Navenda / Mezopotamya Moschee",
+      "ortsteil" : "Neukölln",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Meteorstraße 52, 13405",
+      "bezirk" : "Reinickendorf",
+      "id" : "erg/moschee-der-ahmadiyya-muslim-jamaat",
+      "name" : "Moschee der Ahmadiyya Muslim Jamaat (Meteorstraße)",
+      "ortsteil" : "Reinickendorf",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Residenzstraße 9, 13409",
+      "bezirk" : "Reinickendorf",
+      "id" : "erg/pak-mohammad-moschee",
+      "name" : "Pak Mohammad Moschee",
+      "ortsteil" : "Reinickendorf",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Möwenweg 36, 12359",
+      "bezirk" : "Neukölln",
+      "id" : "erg/rudower-moschee",
+      "name" : "Rudower Moschee (Aziziye Camii Buckow)",
+      "ortsteil" : "Buckow",
+      "quelle" : "https://www.if-berlin.de/mitgliedsvereine/"
+    },
+    {
+      "adresse" : "Amsterdamer Straße 17A, 13347",
+      "bezirk" : "Mitte",
+      "id" : "erg/sultan-abdulhamid-moschee",
+      "name" : "Sultan Abdulhamid Moschee",
+      "ortsteil" : "Wedding",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Brunsbütteler Damm 108, 13581",
+      "bezirk" : "Spandau",
+      "id" : "erg/teiba-kulturzentrum-fur-bildung-und-verstandigung",
+      "name" : "Teiba – Kulturzentrum für Bildung und Verständigung",
+      "ortsteil" : "Spandau",
+      "quelle" : "https://www.if-berlin.de/mitgliedsvereine/"
+    },
+    {
+      "adresse" : "Reichenberger Straße 149, 10999",
+      "bezirk" : "Friedrichshain-Kreuzberg",
+      "id" : "erg/turk-gures-kulubu",
+      "name" : "Türk Güres Kulübü",
+      "ortsteil" : "Kreuzberg",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Reichenberger Straße 147, 10999",
+      "bezirk" : "Friedrichshain-Kreuzberg",
+      "id" : "erg/vahdet-kulturverein",
+      "name" : "Vahdet Kulturverein",
+      "ortsteil" : "Kreuzberg",
+      "quelle" : "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+    },
+    {
+      "adresse" : "Boppstraße 4, 10967",
+      "bezirk" : "Friedrichshain-Kreuzberg",
+      "id" : "erg/vakif-moschee",
+      "name" : "Vakif Moschee (Berlin Vakif Camii)",
+      "ortsteil" : "Kreuzberg",
+      "quelle" : "https://www.if-berlin.de/mitgliedsvereine/"
+    }
+  ],
+  "osm" : {
+    "aussortiert" : [
+      {
+        "grund" : "Gebetsort ohne Religionsangabe, Name ohne Hinweis (ohne Namen)",
+        "id" : "node/9592974541",
+        "name" : ""
+      },
+      {
+        "grund" : "Gebetsort ohne Religionsangabe, Name ohne Hinweis („Adventgemeinde Waldfriede“)",
+        "id" : "node/336571772",
+        "name" : "Adventgemeinde Waldfriede"
+      },
+      {
+        "grund" : "Gebetsort ohne Religionsangabe, Name ohne Hinweis („Fontane-Gedenkstätte“)",
+        "id" : "way/1203293667",
+        "name" : "Fontane-Gedenkstätte"
+      },
+      {
+        "grund" : "Gebetsort ohne Religionsangabe, Name ohne Hinweis („Lazarus Kapelle“)",
+        "id" : "way/53258071",
+        "name" : "Lazarus Kapelle"
+      },
+      {
+        "grund" : "Name passt, aber kein Gebetsort",
+        "id" : "way/126735489",
+        "name" : "FB Geschichts- und Kulturwissenschaften"
+      },
+      {
+        "grund" : "Name passt, aber kein Gebetsort",
+        "id" : "way/126735505",
+        "name" : "FB Geschichts- und Kulturwissenschaften"
+      },
+      {
+        "grund" : "in OSM als nicht mehr aktiv markiert (disused:amenity=place_of_worship)",
+        "id" : "node/29186788",
+        "name" : "Hicret Camii"
+      },
+      {
+        "grund" : "in OSM als nicht mehr aktiv markiert (disused:amenity=place_of_worship)",
+        "id" : "node/11258323951",
+        "name" : "Ibn Rushd-Goethe Moschee"
+      },
+      {
+        "grund" : "in OSM als nicht mehr aktiv markiert (disused:amenity=place_of_worship)",
+        "id" : "node/4777467917",
+        "name" : "Yunus Emre Moschee"
+      },
+      {
+        "grund" : "kein Gebetsort (amenity=community_centre)",
+        "id" : "node/11381002618",
+        "name" : "Al Mougtaba"
+      },
+      {
+        "grund" : "kein Gebetsort (amenity=community_centre)",
+        "id" : "node/5433698122",
+        "name" : "Bosniakische Gemeinde IKRE Berlin e.V."
+      },
+      {
+        "grund" : "kein Gebetsort (amenity=library)",
+        "id" : "node/4221527005",
+        "name" : "Zweigbibliothek Asien-/Afrikawissenschaften und Islamische Theologie"
+      },
+      {
+        "grund" : "kein Gebetsort (amenity=mortuary)",
+        "id" : "node/13294527999",
+        "name" : "Furkan Bestattungen"
+      },
+      {
+        "grund" : "kein Gebetsort (amenity=social_facility)",
+        "id" : "node/14375559509",
+        "name" : "Muslimischer Wohlfahrtsdienst"
+      },
+      {
+        "grund" : "kein Gebetsort (club=religion)",
+        "id" : "node/8265318082",
+        "name" : "Ottoman Sufi Center"
+      },
+      {
+        "grund" : "kein Gebetsort (landuse=cemetery)",
+        "id" : "way/977975940",
+        "name" : ""
+      },
+      {
+        "grund" : "kein Gebetsort (landuse=cemetery)",
+        "id" : "way/977975941",
+        "name" : ""
+      },
+      {
+        "grund" : "kein Gebetsort (landuse=cemetery)",
+        "id" : "relation/13149147",
+        "name" : ""
+      },
+      {
+        "grund" : "kein Gebetsort (landuse=cemetery)",
+        "id" : "relation/13149149",
+        "name" : ""
+      },
+      {
+        "grund" : "kein Gebetsort (landuse=cemetery)",
+        "id" : "node/12891034889",
+        "name" : "Muslimischer Friedhof"
+      },
+      {
+        "grund" : "kein Gebetsort (landuse=cemetery)",
+        "id" : "relation/14207480",
+        "name" : "Türkischer Friedhof Berlin"
+      },
+      {
+        "grund" : "kein Gebetsort (landuse=religious)",
+        "id" : "way/157333163",
+        "name" : ""
+      },
+      {
+        "grund" : "kein Gebetsort (landuse=religious)",
+        "id" : "way/548021833",
+        "name" : ""
+      },
+      {
+        "grund" : "kein Gebetsort (landuse=religious)",
+        "id" : "way/1423021288",
+        "name" : ""
+      },
+      {
+        "grund" : "kein Gebetsort (office=association)",
+        "id" : "node/2477352558",
+        "name" : "Arressalah, Gesellschaft zur Förderung des Koran und Arabisch-Unterrichts"
+      },
+      {
+        "grund" : "kein Gebetsort (office=diplomatic)",
+        "id" : "way/78061113",
+        "name" : "Botschaft der Islamischen Republik Afghanistan"
+      },
+      {
+        "grund" : "kein Gebetsort (office=diplomatic)",
+        "id" : "way/33840382",
+        "name" : "Botschaft der Islamischen Republik Iran"
+      },
+      {
+        "grund" : "kein Gebetsort (office=diplomatic)",
+        "id" : "node/6939507493",
+        "name" : "Botschaft der Islamischen Republik Mauretanien"
+      },
+      {
+        "grund" : "kein Gebetsort (office=diplomatic)",
+        "id" : "way/26708487",
+        "name" : "Botschaft der Islamischen Republik Pakistan"
+      },
+      {
+        "grund" : "kein Gebetsort (office=diplomatic)",
+        "id" : "node/12158159241",
+        "name" : "Iran Haus - Kulturabteilung der Botschaft der Islamischen Republik Iran"
+      },
+      {
+        "grund" : "kein Gebetsort (office=educational_institution)",
+        "id" : "node/5105109937",
+        "name" : "Al-Mustafa Institut"
+      },
+      {
+        "grund" : "kein Gebetsort (shop=funeral_directors)",
+        "id" : "node/9057908953",
+        "name" : "Taha"
+      },
+      {
+        "grund" : "kein Gebetsort (tourism=information)",
+        "id" : "node/5492274697",
+        "name" : "Islamischer Friedhof"
+      },
+      {
+        "grund" : "religion=muslim ohne Gebetsort-Merkmal",
+        "id" : "way/977975939",
+        "name" : ""
+      }
+    ],
+    "geladen" : 104,
+    "stand" : "2026-12-22T12:57:21Z",
+    "uebernommen" : 67
+  },
+  "stadt" : "berlin",
+  "vorher" : 67,
+  "wikidata" : {
+    "geladen" : 21,
+    "neu" : [
+      {
+        "adresse" : "Torfstraße 14, 13353",
+        "bezirk" : "Mitte",
+        "id" : "wikidata/Q24237616",
+        "name" : "As-Sahaba-Moschee",
+        "ortsteil" : "Wedding",
+        "quelle" : "https://www.wikidata.org/wiki/Q24237616"
+      }
+    ],
+    "teilweise" : 0,
+    "uebersprungen" : [
+      {
+        "grund" : "ausgeschlossen: Laut Presse (2023) wegen Drohungen für den offenen Betrieb geschlossen; in OpenStreetMap als nicht mehr aktiv markiert (node/11258323951). Eine Wiedereröffnung ist nicht belegt.",
+        "id" : "wikidata/Q30447692",
+        "name" : "Ibn-Rushd-Goethe-Moschee"
+      }
+    ],
+    "zusammengefuehrt" : [
+      {
+        "id" : "wikidata/Q12497270",
+        "mit" : "node/2529484537",
+        "mitName" : "Indonesisches Weisheits- & Kulturzentrum",
+        "name" : "Masjid Al Falah, Berlin, Jerman"
+      },
+      {
+        "id" : "wikidata/Q136304429",
+        "mit" : "node/7548668191",
+        "mitName" : "Turgut Alp Camii",
+        "name" : "Koca-Sinan-Moschee"
+      },
+      {
+        "id" : "wikidata/Q1430748",
+        "mit" : "way/59876748",
+        "mitName" : "Omar-Ibn-Al-Khattab-Moschee",
+        "name" : "Umar-Ibn-Al-Khattab-Moschee"
+      },
+      {
+        "id" : "wikidata/Q15616559",
+        "mit" : "way/27102241",
+        "mitName" : "al-Nur Moschee",
+        "name" : "Al-Nur-Moschee"
+      },
+      {
+        "id" : "wikidata/Q1563269",
+        "mit" : "way/37739173",
+        "mitName" : "Mevlana-Moschee",
+        "name" : "Mevlana-Moschee"
+      },
+      {
+        "id" : "wikidata/Q23785369",
+        "mit" : "node/5988221849",
+        "mitName" : "Ibrahim-al-Khalil-Moschee",
+        "name" : "Ibrahim-al-Khalil-Moschee"
+      },
+      {
+        "id" : "wikidata/Q238528",
+        "mit" : "way/30098331",
+        "mitName" : "Wilmersdorfer Moschee",
+        "name" : "Wilmersdorfer Moschee"
+      },
+      {
+        "id" : "wikidata/Q328829",
+        "mit" : "way/195012016",
+        "mitName" : "Khadija Moschee",
+        "name" : "Khadija-Moschee"
+      },
+      {
+        "id" : "wikidata/Q388677",
+        "mit" : "way/30900412",
+        "mitName" : "Şehitlik-Moschee",
+        "name" : "Şehitlik-Moschee"
+      }
+    ]
+  }
+}

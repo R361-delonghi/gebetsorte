@@ -1,0 +1,1069 @@
+{
+  "ausgeschlossen": [
+    {
+      "id": "erg/yunus-emre-camii",
+      "name": "Yunus Emre Camii, Reinickendorfer Straße 38",
+      "grund": "In OpenStreetMap am 09.10.2026 als nicht mehr aktiv geprüft (node/4777467917, disused:amenity=place_of_worship). Die Senatsstudie (Stand 2018) und die Drucksache 19/25409 (März 2026) nennen die Gemeinde noch; OSM hat Vorrang.",
+      "quelle": "https://www.openstreetmap.org/node/4777467917",
+      "geprueft": "2026-12-22"
+    },
+    {
+      "geprueft": "2026-12-22",
+      "grund": "Laut Presse (2023) wegen Drohungen für den offenen Betrieb geschlossen; in OpenStreetMap als nicht mehr aktiv markiert (node/11258323951). Eine Wiedereröffnung ist nicht belegt.",
+      "id": "wikidata/Q30447692",
+      "name": "Ibn-Rushd-Goethe-Moschee",
+      "quelle": "https://www.tagesspiegel.de/berlin/von-is-terror-bedroht-liberale-ibn-rushd-goethe-moschee-in-berlin-kundigt-schliessung-an-10685749.html"
+    }
+  ],
+  "beschreibung": "Orte, die weder in OpenStreetMap noch in Wikidata stehen. Name und Adresse nur aus Originalquellen (Website/Impressum der Gemeinde, Verbandsseiten, Vereinsregister, Presse, Behörden) – nicht aus Google Maps, Yelp oder Branchenbüchern. Koordinaten: perl scripts/geocode.pl. Status „unbestätigt“ wird in der App als „noch nicht bestätigt“ angezeigt.",
+  "felder": {
+    "koordinatenGenauigkeit": "Hausnummer | Straße",
+    "status": "unbestätigt | bestätigt (vor Ort oder direkt bei der Gemeinde geprüft)",
+    "nurAnreichern": "true: Ort steht schon in OSM/Wikidata, der Eintrag liefert nur Adresse und Quelle"
+  },
+  "orte": [
+    {
+      "adresse": {
+        "hausnummer": "4",
+        "ort": "Berlin",
+        "plz": "12053",
+        "strasse": "Leykestraße"
+      },
+      "bezirk": "Neukölln",
+      "geprueft": "2026-12-22",
+      "id": "afrikanische-islamische-moschee",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.474843,
+      "lon": 13.428992,
+      "name": "Afrikanische Islamische Moschee",
+      "ortsteil": "Neukölln",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "17",
+        "ort": "Berlin",
+        "plz": "10557",
+        "strasse": "Perleberger Straße"
+      },
+      "bezirk": "Mitte",
+      "geprueft": "2026-12-22",
+      "id": "al-hassanein",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.533271,
+      "lon": 13.351798,
+      "name": "Al-Hassanein",
+      "ortsteil": "Moabit",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IGS",
+      "weitereQuellen": [
+        {
+          "art": "Veröffentlichung einer Behörde",
+          "titel": "Abgeordnetenhaus Berlin, Drucksache 19/25409 (Antwort vom 20.03.2026): nennt die Gemeinde als aktiv, ohne Adresse",
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25409.pdf"
+        }
+      ]
+    },
+    {
+      "adresse": {
+        "hausnummer": "79",
+        "ort": "Berlin",
+        "plz": "12049",
+        "strasse": "Flughafenstraße"
+      },
+      "bezirk": "Neukölln",
+      "geprueft": "2026-12-22",
+      "id": "al-irschad-marqaz-al-qaem",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.480113,
+      "lon": 13.421885,
+      "name": "Al-Irschad / Marqaz Al-Qaem",
+      "notiz": "Adresse laut Quelle: Flughafenstr. 79/81",
+      "ortsteil": "Neukölln",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IGS"
+    },
+    {
+      "adresse": {
+        "hausnummer": "98",
+        "ort": "Berlin",
+        "plz": "12043",
+        "strasse": "Kienitzer Straße"
+      },
+      "bezirk": "Neukölln",
+      "geprueft": "2026-12-22",
+      "id": "al-mustafa-moschee",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.47636,
+      "lon": 13.425497,
+      "name": "Al-Mustafa Moschee",
+      "ortsteil": "Neukölln",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IGS"
+    },
+    {
+      "adresse": {
+        "hausnummer": "70",
+        "ort": "Berlin",
+        "plz": "13355",
+        "strasse": "Brunnenstraße"
+      },
+      "bezirk": "Mitte",
+      "geprueft": "2026-12-22",
+      "id": "arresalah-moschee",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.541554,
+      "lon": 13.393774,
+      "name": "Arresalah Moschee",
+      "notiz": "Adresse laut Quelle: Brunnenstr. 70/71",
+      "ortsteil": "Gesundbrunnen",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null,
+      "weitereQuellen": [
+        {
+          "art": "Veröffentlichung einer Behörde",
+          "titel": "Abgeordnetenhaus Berlin, Drucksache 19/25409 (Antwort vom 20.03.2026): nennt die Gemeinde als aktiv, ohne Adresse",
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25409.pdf"
+        }
+      ]
+    },
+    {
+      "id": "as-sahaba-moschee",
+      "stadt": "berlin",
+      "religion": "muslim",
+      "name": "As-Sahaba-Moschee",
+      "adresse": {
+        "strasse": "Torfstraße",
+        "hausnummer": "14",
+        "plz": "13353",
+        "ort": "Berlin"
+      },
+      "bezirk": "Mitte",
+      "ortsteil": "Wedding",
+      "lat": 52.541318,
+      "lon": 13.351054,
+      "koordinatenGenauigkeit": "Hausnummer",
+      "quelle": {
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "art": "Veröffentlichung einer Behörde"
+      },
+      "geprueft": "2026-12-22",
+      "status": "unbestätigt",
+      "nurAnreichern": true,
+      "notiz": "Steht in Wikidata (Q24237616), dort ohne Adresse. Dieser Eintrag liefert nur die Adresse."
+    },
+    {
+      "adresse": {
+        "hausnummer": "64",
+        "ort": "Berlin",
+        "plz": "10963",
+        "strasse": "Großbeerenstraße"
+      },
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "geprueft": "2026-12-22",
+      "id": "az-zahraa-versammlung",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.494401,
+      "lon": 13.384073,
+      "name": "Az-Zahraa Versammlung",
+      "ortsteil": "Kreuzberg",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "18",
+        "ort": "Berlin",
+        "plz": "13347",
+        "strasse": "Lindower Straße"
+      },
+      "bezirk": "Mitte",
+      "geprueft": "2026-12-22",
+      "id": "bayezid-camii",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.543884,
+      "lon": 13.367921,
+      "name": "Bayezid Camii",
+      "ortsteil": "Wedding",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "VIKZ"
+    },
+    {
+      "adresse": {
+        "hausnummer": "17",
+        "ort": "Berlin",
+        "plz": "13357",
+        "strasse": "Buttmannstraße"
+      },
+      "bezirk": "Mitte",
+      "geprueft": "2026-12-22",
+      "id": "bengalisch-islamisches-kulturzentrum-masjid-al-ummah",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.551973,
+      "lon": 13.378935,
+      "name": "Bengalisch-islamisches Kulturzentrum / Masjid Al-Ummah",
+      "ortsteil": "Gesundbrunnen",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "30",
+        "ort": "Berlin",
+        "plz": "13405",
+        "strasse": "Meteorstraße"
+      },
+      "bezirk": "Reinickendorf",
+      "geprueft": "2026-12-22",
+      "id": "dzemat-ikre-berlin-bosniakische-gemeinde-ikre-berlin",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.563347,
+      "lon": 13.32162,
+      "name": "Dzemat Ikre Berlin / Bosniakische Gemeinde Ikre Berlin",
+      "ortsteil": "Reinickendorf",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IGBD",
+      "weitereQuellen": [
+        {
+          "art": "Veröffentlichung einer Behörde",
+          "titel": "Abgeordnetenhaus Berlin, Drucksache 19/25409 (Antwort vom 20.03.2026): nennt die Gemeinde als aktiv, ohne Adresse",
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25409.pdf"
+        }
+      ]
+    },
+    {
+      "adresse": {
+        "hausnummer": "2",
+        "ort": "Berlin",
+        "plz": "12101",
+        "strasse": "Tempelhofer Damm"
+      },
+      "bezirk": "Tempelhof-Schöneberg",
+      "geprueft": "2026-12-22",
+      "id": "elite-bildung",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.483951,
+      "lon": 13.385628,
+      "name": "Elite Bildung",
+      "notiz": "Bildungsverein, in der Senatsstudie als Gebetsraum geführt",
+      "ortsteil": "Tempelhof",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "Hizmet"
+    },
+    {
+      "adresse": {
+        "hausnummer": "189",
+        "ort": "Berlin",
+        "plz": "10999",
+        "strasse": "Oranienstraße"
+      },
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "geprueft": "2026-12-22",
+      "id": "ertugrul-gazi-camii",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.500109,
+      "lon": 13.421789,
+      "name": "Ertuğrul Gazi Camii",
+      "ortsteil": "Kreuzberg",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "26",
+        "ort": "Berlin",
+        "plz": "10961",
+        "strasse": "Riemannstraße"
+      },
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "geprueft": "2026-12-22",
+      "id": "hasan-basri-moschee",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.490856,
+      "lon": 13.390761,
+      "name": "Hasan-Basri-Moschee",
+      "notiz": "Senatsstudie (Stand 2018): Nostizstr. 19, 10961; Presseberichte: Nostitzstraße",
+      "ortsteil": "Kreuzberg",
+      "quelle": {
+        "art": "Verbandsseite",
+        "titel": "Islamische Föderation in Berlin – Mitgliedsvereine",
+        "url": "https://www.if-berlin.de/mitgliedsvereine/"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IFB",
+      "weitereQuellen": [
+        {
+          "art": "Veröffentlichung einer Behörde",
+          "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018 – dort noch: Nostizstr. 19, 10961",
+          "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+        },
+        {
+          "art": "Presseartikel",
+          "titel": "Berliner Zeitung: „Hasan-Basri-Moschee in der Nostitzstraße“ (nennt nur die Straße)",
+          "url": "https://www.berliner-zeitung.de/article/hasan-basri-moschee-in-der-nostitzstrasse-fenster-von-moschee-in-kreuzberg-mit-pflastersteinen-eingeworfen-479384"
+        }
+      ]
+    },
+    {
+      "adresse": {
+        "hausnummer": "16",
+        "ort": "Berlin",
+        "plz": "10559",
+        "strasse": "Rathenower Straße"
+      },
+      "bezirk": "Mitte",
+      "geprueft": "2026-12-22",
+      "id": "haus-der-weisheit-darul-hikma",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.529801,
+      "lon": 13.353808,
+      "name": "Haus der Weisheit / Darul Hikma",
+      "ortsteil": "Moabit",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null,
+      "weitereQuellen": [
+        {
+          "art": "Veröffentlichung einer Behörde",
+          "titel": "Abgeordnetenhaus Berlin, Drucksache 19/25409 (Antwort vom 20.03.2026): nennt die Gemeinde als aktiv, ohne Adresse",
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25409.pdf"
+        }
+      ]
+    },
+    {
+      "adresse": {
+        "hausnummer": "57",
+        "ort": "Berlin",
+        "plz": "10551",
+        "strasse": "Waldstraße"
+      },
+      "bezirk": "Mitte",
+      "geprueft": "2026-12-22",
+      "id": "haus-der-weisheit-darul-hikma-waldstrasse",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.528,
+      "lon": 13.330487,
+      "name": "Haus der Weisheit / Darul Hikma (Waldstraße)",
+      "ortsteil": "Moabit",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "101",
+        "ort": "Berlin",
+        "plz": "13585",
+        "strasse": "Neuendorfer Straße"
+      },
+      "bezirk": "Spandau",
+      "geprueft": "2026-12-22",
+      "id": "hoca-ahmet-yesevi-camii",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.542503,
+      "lon": 13.205861,
+      "name": "Hoca Ahmet Yesevi Camii",
+      "ortsteil": "Spandau",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "47A",
+        "ort": "Berlin",
+        "plz": "13349",
+        "strasse": "Müllerstraße"
+      },
+      "bezirk": "Mitte",
+      "geprueft": "2026-12-22",
+      "id": "idara-minhaj-ul-quran-pakistanisches-kulturzentrum",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.551929,
+      "lon": 13.349848,
+      "name": "Idara Minhaj-ul-Quran / Pakistanisches Kulturzentrum",
+      "ortsteil": "Wedding",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null,
+      "weitereQuellen": [
+        {
+          "art": "Veröffentlichung einer Behörde",
+          "titel": "Abgeordnetenhaus Berlin, Drucksache 19/25409 (Antwort vom 20.03.2026): nennt die Gemeinde als aktiv, ohne Adresse",
+          "url": "https://pardok.parlament-berlin.de/starweb/adis/citat/VT/19/SchrAnfr/S19-25409.pdf"
+        }
+      ]
+    },
+    {
+      "adresse": {
+        "hausnummer": "184",
+        "ort": "Berlin",
+        "plz": "12355",
+        "strasse": "Köpenicker Straße"
+      },
+      "bezirk": "Neukölln",
+      "geprueft": "2026-12-22",
+      "id": "institut-fur-islamische-information",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.418478,
+      "lon": 13.496902,
+      "name": "Institut für Islamische Information (I-ISIN)",
+      "notiz": "Bildungsverein, in der Senatsstudie als Gebetsraum geführt",
+      "ortsteil": "Rudow",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "Hizmet"
+    },
+    {
+      "adresse": {
+        "hausnummer": "5",
+        "ort": "Berlin",
+        "plz": "12099",
+        "strasse": "Ordensmeisterstraße"
+      },
+      "bezirk": "Tempelhof-Schöneberg",
+      "geprueft": "2026-12-22",
+      "id": "islamische-gemeinde-der-iraner-in-berlin-brandenburg",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.456815,
+      "lon": 13.389329,
+      "name": "Islamische Gemeinde der Iraner in Berlin-Brandenburg",
+      "ortsteil": "Tempelhof",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IGS"
+    },
+    {
+      "adresse": {
+        "hausnummer": "27",
+        "ort": "Berlin",
+        "plz": "12045",
+        "strasse": "Finowstraße"
+      },
+      "bezirk": "Neukölln",
+      "geprueft": "2026-12-22",
+      "id": "islamisches-kultur-und-erziehungszentrum",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.48187,
+      "lon": 13.442302,
+      "name": "Islamisches Kultur- und Erziehungszentrum",
+      "notiz": "Adresse laut Quelle: Finowstr. 27, Hinterhaus",
+      "ortsteil": "Neukölln",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "ZMD"
+    },
+    {
+      "adresse": {
+        "hausnummer": "91",
+        "ort": "Berlin",
+        "plz": "10963",
+        "strasse": "Großbeerenstraße"
+      },
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "geprueft": "2026-12-22",
+      "id": "islamisches-multikulturelles-zentrum-afrikanische-moschee",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.499842,
+      "lon": 13.38588,
+      "name": "Islamisches Multikulturelles Zentrum (IMZ) / Afrikanische Moschee",
+      "ortsteil": "Kreuzberg",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "ZMD"
+    },
+    {
+      "adresse": {
+        "hausnummer": "14",
+        "ort": "Berlin",
+        "plz": "13587",
+        "strasse": "Streitstraße"
+      },
+      "bezirk": "Spandau",
+      "geprueft": "2026-12-22",
+      "id": "kardelen-kultur",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.557971,
+      "lon": 13.208511,
+      "name": "Kardelen Kultur",
+      "notiz": "Bildungsverein, in der Senatsstudie als Gebetsraum geführt",
+      "ortsteil": "Hakenfelde",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "Hizmet"
+    },
+    {
+      "adresse": {
+        "hausnummer": "12",
+        "ort": "Berlin",
+        "plz": "13357",
+        "strasse": "Badstraße"
+      },
+      "bezirk": "Mitte",
+      "geprueft": "2026-12-22",
+      "id": "kubik",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.550525,
+      "lon": 13.38516,
+      "name": "Kubik",
+      "notiz": "Bildungsverein, in der Senatsstudie als Gebetsraum geführt",
+      "ortsteil": "Gesundbrunnen",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "Hizmet"
+    },
+    {
+      "adresse": {
+        "hausnummer": "55",
+        "ort": "Berlin",
+        "plz": "10969",
+        "strasse": "Oranienstraße"
+      },
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "geprueft": "2026-12-22",
+      "id": "kulturakademie-m-b",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.503411,
+      "lon": 13.41196,
+      "name": "Kulturakademie M&B",
+      "notiz": "Bildungsverein, in der Senatsstudie als Gebetsraum geführt",
+      "ortsteil": "Kreuzberg",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "Hizmet"
+    },
+    {
+      "adresse": {
+        "hausnummer": "79",
+        "ort": "Berlin",
+        "plz": "13409",
+        "strasse": "Friedrich-Wilhelm-Straße"
+      },
+      "bezirk": "Reinickendorf",
+      "geprueft": "2026-12-22",
+      "id": "kulturzentrum-der-afghanen-in-berlin",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.569673,
+      "lon": 13.364216,
+      "name": "Kulturzentrum der Afghanen in Berlin",
+      "ortsteil": "Reinickendorf",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IGS"
+    },
+    {
+      "adresse": {
+        "hausnummer": "96",
+        "ort": "Berlin",
+        "plz": "13439",
+        "strasse": "Quickborner Straße"
+      },
+      "bezirk": "Reinickendorf",
+      "geprueft": "2026-12-22",
+      "id": "lubars-camii",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.606414,
+      "lon": 13.364367,
+      "name": "Lübars Camii",
+      "ortsteil": "Märkisches Viertel",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "VIKZ"
+    },
+    {
+      "adresse": {
+        "hausnummer": "33",
+        "ort": "Berlin",
+        "plz": "13347",
+        "strasse": "Utrechter Straße"
+      },
+      "bezirk": "Mitte",
+      "geprueft": "2026-12-22",
+      "id": "markaz-farhang-islami-kulturzentrum-der-afghanen-in-berlin",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.550915,
+      "lon": 13.360013,
+      "name": "Markaz Farhang Islami – Kulturzentrum der Afghanen in Berlin",
+      "ortsteil": "Wedding",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "17",
+        "ort": "Berlin",
+        "plz": "13347",
+        "strasse": "Maxstraße"
+      },
+      "bezirk": "Mitte",
+      "geprueft": "2026-12-22",
+      "id": "markaz-imam-al-mudjtabi",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.55043,
+      "lon": 13.361913,
+      "name": "Markaz Imam al-Mudjtabi",
+      "ortsteil": "Wedding",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IGS"
+    },
+    {
+      "adresse": {
+        "hausnummer": "16",
+        "ort": "Berlin",
+        "plz": "10997",
+        "strasse": "Eisenbahnstraße"
+      },
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "geprueft": "2026-12-22",
+      "id": "medreseti-nuriye",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.503338,
+      "lon": 13.433823,
+      "name": "Medreseti Nuriye",
+      "ortsteil": "Kreuzberg",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "41",
+        "ort": "Berlin",
+        "plz": "12051",
+        "strasse": "Glasower Straße"
+      },
+      "bezirk": "Neukölln",
+      "geprueft": "2026-12-22",
+      "id": "merkez-furkan",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.464064,
+      "lon": 13.434801,
+      "name": "Merkez Furkan",
+      "ortsteil": "Neukölln",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "194",
+        "ort": "Berlin",
+        "plz": "12055",
+        "strasse": "Karl-Marx-Straße"
+      },
+      "bezirk": "Neukölln",
+      "geprueft": "2026-12-22",
+      "id": "mizgefta-navenda-mezopotamya-moschee",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.472881,
+      "lon": 13.440858,
+      "name": "Mizgefta Navenda / Mezopotamya Moschee",
+      "ortsteil": "Neukölln",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "52",
+        "ort": "Berlin",
+        "plz": "13405",
+        "strasse": "Meteorstraße"
+      },
+      "bezirk": "Reinickendorf",
+      "geprueft": "2026-12-22",
+      "id": "moschee-der-ahmadiyya-muslim-jamaat",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.564093,
+      "lon": 13.317617,
+      "name": "Moschee der Ahmadiyya Muslim Jamaat (Meteorstraße)",
+      "notiz": "Postleitzahl in der Quelle: 13045 (vermutlich Tippfehler, Meteorstraße liegt in 13405)",
+      "ortsteil": "Reinickendorf",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "AMJ"
+    },
+    {
+      "adresse": {
+        "hausnummer": "9",
+        "ort": "Berlin",
+        "plz": "13409",
+        "strasse": "Residenzstraße"
+      },
+      "bezirk": "Reinickendorf",
+      "geprueft": "2026-12-22",
+      "id": "pak-mohammad-moschee",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.572347,
+      "lon": 13.359508,
+      "name": "Pak Mohammad Moschee",
+      "ortsteil": "Reinickendorf",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "36",
+        "ort": "Berlin",
+        "plz": "12359",
+        "strasse": "Möwenweg"
+      },
+      "bezirk": "Neukölln",
+      "geprueft": "2026-12-22",
+      "id": "rudower-moschee",
+      "koordinatenGenauigkeit": "Straße",
+      "lat": 52.440888,
+      "lon": 13.459994,
+      "name": "Rudower Moschee (Aziziye Camii Buckow)",
+      "notiz": "Adresse laut IFB: Möwenweg 36-40; Senatsstudie: Aziziye Camii Buckow, Möwenweg 36–38",
+      "ortsteil": "Buckow",
+      "quelle": {
+        "art": "Verbandsseite",
+        "titel": "Islamische Föderation in Berlin – Mitgliedsvereine",
+        "url": "https://www.if-berlin.de/mitgliedsvereine/"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IFB"
+    },
+    {
+      "adresse": {
+        "hausnummer": "17A",
+        "ort": "Berlin",
+        "plz": "13347",
+        "strasse": "Amsterdamer Straße"
+      },
+      "bezirk": "Mitte",
+      "geprueft": "2026-12-22",
+      "id": "sultan-abdulhamid-moschee",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.55113,
+      "lon": 13.356469,
+      "name": "Sultan Abdulhamid Moschee",
+      "ortsteil": "Wedding",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IGMG"
+    },
+    {
+      "adresse": {
+        "hausnummer": "108",
+        "ort": "Berlin",
+        "plz": "13581",
+        "strasse": "Brunsbütteler Damm"
+      },
+      "bezirk": "Spandau",
+      "geprueft": "2026-12-22",
+      "id": "teiba-kulturzentrum-fur-bildung-und-verstandigung",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.534596,
+      "lon": 13.182203,
+      "name": "Teiba – Kulturzentrum für Bildung und Verständigung",
+      "ortsteil": "Spandau",
+      "quelle": {
+        "art": "Verbandsseite",
+        "titel": "Islamische Föderation in Berlin – Mitgliedsvereine",
+        "url": "https://www.if-berlin.de/mitgliedsvereine/"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IFB"
+    },
+    {
+      "adresse": {
+        "hausnummer": "149",
+        "ort": "Berlin",
+        "plz": "10999",
+        "strasse": "Reichenberger Straße"
+      },
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "geprueft": "2026-12-22",
+      "id": "turk-gures-kulubu",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.497287,
+      "lon": 13.425439,
+      "name": "Türk Güres Kulübü",
+      "notiz": "Ringerverein, in der Senatsstudie als Gebetsraum geführt",
+      "ortsteil": "Kreuzberg",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "DITIB"
+    },
+    {
+      "adresse": {
+        "hausnummer": "147",
+        "ort": "Berlin",
+        "plz": "10999",
+        "strasse": "Reichenberger Straße"
+      },
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "geprueft": "2026-12-22",
+      "id": "vahdet-kulturverein",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.497169,
+      "lon": 13.425876,
+      "name": "Vahdet Kulturverein",
+      "ortsteil": "Kreuzberg",
+      "quelle": {
+        "art": "Veröffentlichung einer Behörde",
+        "titel": "Islamisches Gemeindeleben in Berlin (Hg. Riem Spielhaus, Nina Mühe), veröffentlicht von der Senatsverwaltung, Verzeichnis „Islamische Gebetsräume in Berlin“, Adressstand Mai 2018",
+        "url": "https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": null
+    },
+    {
+      "adresse": {
+        "hausnummer": "4",
+        "ort": "Berlin",
+        "plz": "10967",
+        "strasse": "Boppstraße"
+      },
+      "bezirk": "Friedrichshain-Kreuzberg",
+      "geprueft": "2026-12-22",
+      "id": "vakif-moschee",
+      "koordinatenGenauigkeit": "Hausnummer",
+      "lat": 52.49087,
+      "lon": 13.421372,
+      "name": "Vakif Moschee (Berlin Vakif Camii)",
+      "ortsteil": "Kreuzberg",
+      "quelle": {
+        "art": "Verbandsseite",
+        "titel": "Islamische Föderation in Berlin – Mitgliedsvereine",
+        "url": "https://www.if-berlin.de/mitgliedsvereine/"
+      },
+      "religion": "muslim",
+      "stadt": "berlin",
+      "status": "unbestätigt",
+      "verband": "IFB"
+    }
+  ],
+  "zuordnungen": [
+    {
+      "grund": "Masjid Al-Falah ist die Moschee des IWKZ e.V. (Feldzeugmeisterstr. 1, laut iwkz.de); Wikidata hat keine Koordinaten.",
+      "quelle": "https://iwkz.de/",
+      "von": "wikidata/Q12497270",
+      "zu": "node/2529484537"
+    }
+  ]
+}

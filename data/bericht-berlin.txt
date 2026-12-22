@@ -1,0 +1,108 @@
+Bericht berlin (2026-12-22T14:22:09)
+
+Orte vorher: 67   jetzt: 106
+  nach Hauptquelle: ergaenzung 38, osm 67, wikidata 1
+OSM: 104 Elemente geladen, 67 Orte übernommen (Stand 2026-12-22T12:57:21Z)
+
+Nach Bezirk (OSM / Wikidata / Ergänzung):
+  Charlottenburg-Wilmersdorf     5  (5 / 0 / 0)
+  Friedrichshain-Kreuzberg      17  (8 / 0 / 9)
+  Mitte                         33  (21 / 1 / 11)
+  Neukölln                      24  (16 / 0 / 8)
+  Pankow                         1  (1 / 0 / 0)
+  Reinickendorf                 10  (5 / 0 / 5)
+  Spandau                        7  (4 / 0 / 3)
+  Tempelhof-Schöneberg           9  (7 / 0 / 2)
+
+Neu gegenüber vorher:
+  + Afrikanische Islamische Moschee — Leykestraße 4, 12053 (Neukölln) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Al-Hassanein — Perleberger Straße 17, 10557 (Mitte) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Al-Irschad / Marqaz Al-Qaem — Flughafenstraße 79, 12049 (Neukölln) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Al-Mustafa Moschee — Kienitzer Straße 98, 12043 (Neukölln) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Arresalah Moschee — Brunnenstraße 70, 13355 (Mitte) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + As-Sahaba-Moschee — Torfstraße 14, 13353 (Mitte) — https://www.wikidata.org/wiki/Q24237616
+  + Az-Zahraa Versammlung — Großbeerenstraße 64, 10963 (Friedrichshain-Kreuzberg) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Bayezid Camii — Lindower Straße 18, 13347 (Mitte) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Bengalisch-islamisches Kulturzentrum / Masjid Al-Ummah — Buttmannstraße 17, 13357 (Mitte) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Dzemat Ikre Berlin / Bosniakische Gemeinde Ikre Berlin — Meteorstraße 30, 13405 (Reinickendorf) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Elite Bildung — Tempelhofer Damm 2, 12101 (Tempelhof-Schöneberg) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Ertuğrul Gazi Camii — Oranienstraße 189, 10999 (Friedrichshain-Kreuzberg) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Hasan-Basri-Moschee — Riemannstraße 26, 10961 (Friedrichshain-Kreuzberg) — https://www.if-berlin.de/mitgliedsvereine/
+  + Haus der Weisheit / Darul Hikma — Rathenower Straße 16, 10559 (Mitte) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Haus der Weisheit / Darul Hikma (Waldstraße) — Waldstraße 57, 10551 (Mitte) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Hoca Ahmet Yesevi Camii — Neuendorfer Straße 101, 13585 (Spandau) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Idara Minhaj-ul-Quran / Pakistanisches Kulturzentrum — Müllerstraße 47A, 13349 (Mitte) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Institut für Islamische Information (I-ISIN) — Köpenicker Straße 184, 12355 (Neukölln) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Islamische Gemeinde der Iraner in Berlin-Brandenburg — Ordensmeisterstraße 5, 12099 (Tempelhof-Schöneberg) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Islamisches Kultur- und Erziehungszentrum — Finowstraße 27, 12045 (Neukölln) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Islamisches Multikulturelles Zentrum (IMZ) / Afrikanische Moschee — Großbeerenstraße 91, 10963 (Friedrichshain-Kreuzberg) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Kardelen Kultur — Streitstraße 14, 13587 (Spandau) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Kubik — Badstraße 12, 13357 (Mitte) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Kulturakademie M&B — Oranienstraße 55, 10969 (Friedrichshain-Kreuzberg) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Kulturzentrum der Afghanen in Berlin — Friedrich-Wilhelm-Straße 79, 13409 (Reinickendorf) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Lübars Camii — Quickborner Straße 96, 13439 (Reinickendorf) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Markaz Farhang Islami – Kulturzentrum der Afghanen in Berlin — Utrechter Straße 33, 13347 (Mitte) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Markaz Imam al-Mudjtabi — Maxstraße 17, 13347 (Mitte) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Medreseti Nuriye — Eisenbahnstraße 16, 10997 (Friedrichshain-Kreuzberg) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Merkez Furkan — Glasower Straße 41, 12051 (Neukölln) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Mizgefta Navenda / Mezopotamya Moschee — Karl-Marx-Straße 194, 12055 (Neukölln) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Moschee der Ahmadiyya Muslim Jamaat (Meteorstraße) — Meteorstraße 52, 13405 (Reinickendorf) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Pak Mohammad Moschee — Residenzstraße 9, 13409 (Reinickendorf) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Rudower Moschee (Aziziye Camii Buckow) — Möwenweg 36, 12359 (Neukölln) — https://www.if-berlin.de/mitgliedsvereine/
+  + Sultan Abdulhamid Moschee — Amsterdamer Straße 17A, 13347 (Mitte) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Teiba – Kulturzentrum für Bildung und Verständigung — Brunsbütteler Damm 108, 13581 (Spandau) — https://www.if-berlin.de/mitgliedsvereine/
+  + Türk Güres Kulübü — Reichenberger Straße 149, 10999 (Friedrichshain-Kreuzberg) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Vahdet Kulturverein — Reichenberger Straße 147, 10999 (Friedrichshain-Kreuzberg) — https://www.berlin.de/sen/kultgz/religion-und-weltanschauung/islamisches-gemeindeleben-in-berlin/2020neu_studieislam_gemeindeleben.pdf
+  + Vakif Moschee (Berlin Vakif Camii) — Boppstraße 4, 10967 (Friedrichshain-Kreuzberg) — https://www.if-berlin.de/mitgliedsvereine/
+
+Wikidata zusammengeführt:
+  = Masjid Al Falah, Berlin, Jerman → Indonesisches Weisheits- & Kulturzentrum (node/2529484537)
+  = Koca-Sinan-Moschee → Turgut Alp Camii (node/7548668191)
+  = Umar-Ibn-Al-Khattab-Moschee → Omar-Ibn-Al-Khattab-Moschee (way/59876748)
+  = Al-Nur-Moschee → al-Nur Moschee (way/27102241)
+  = Mevlana-Moschee → Mevlana-Moschee (way/37739173)
+  = Ibrahim-al-Khalil-Moschee → Ibrahim-al-Khalil-Moschee (node/5988221849)
+  = Wilmersdorfer Moschee → Wilmersdorfer Moschee (way/30098331)
+  = Khadija-Moschee → Khadija Moschee (way/195012016)
+  = Şehitlik-Moschee → Şehitlik-Moschee (way/30900412)
+
+Wikidata übersprungen:
+  ! Ibn-Rushd-Goethe-Moschee (wikidata/Q30447692): ausgeschlossen: Laut Presse (2023) wegen Drohungen für den offenen Betrieb geschlossen; in OpenStreetMap als nicht mehr aktiv markiert (node/11258323951). Eine Wiedereröffnung ist nicht belegt.
+
+Ergänzungen, die einen OSM/Wikidata-Eintrag nur um Adresse/Quelle ergänzen:
+  + As-Sahaba-Moschee → As-Sahaba-Moschee (wikidata/Q24237616)
+
+Ergänzungen, die in OSM stehen, aber nicht als Gebetsort (dort korrigieren):
+  ~ Arresalah Moschee → Arressalah, Gesellschaft zur Förderung des Koran und Arabisch-Unterrichts (node/2477352558, office=association)
+  ~ Dzemat Ikre Berlin / Bosniakische Gemeinde Ikre Berlin → Bosniakische Gemeinde IKRE Berlin e.V. (node/5433698122, amenity=community_centre)
+  ~ Markaz Imam al-Mudjtabi → Al Mougtaba (node/11381002618, amenity=community_centre)
+
+OSM aussortiert:
+  -  (node/9592974541): Gebetsort ohne Religionsangabe, Name ohne Hinweis (ohne Namen)
+  - Adventgemeinde Waldfriede (node/336571772): Gebetsort ohne Religionsangabe, Name ohne Hinweis („Adventgemeinde Waldfriede“)
+  - Fontane-Gedenkstätte (way/1203293667): Gebetsort ohne Religionsangabe, Name ohne Hinweis („Fontane-Gedenkstätte“)
+  - Lazarus Kapelle (way/53258071): Gebetsort ohne Religionsangabe, Name ohne Hinweis („Lazarus Kapelle“)
+  - FB Geschichts- und Kulturwissenschaften (way/126735489): Name passt, aber kein Gebetsort
+  - FB Geschichts- und Kulturwissenschaften (way/126735505): Name passt, aber kein Gebetsort
+  - Hicret Camii (node/29186788): in OSM als nicht mehr aktiv markiert (disused:amenity=place_of_worship)
+  - Ibn Rushd-Goethe Moschee (node/11258323951): in OSM als nicht mehr aktiv markiert (disused:amenity=place_of_worship)
+  - Yunus Emre Moschee (node/4777467917): in OSM als nicht mehr aktiv markiert (disused:amenity=place_of_worship)
+  - Al Mougtaba (node/11381002618): kein Gebetsort (amenity=community_centre)
+  - Bosniakische Gemeinde IKRE Berlin e.V. (node/5433698122): kein Gebetsort (amenity=community_centre)
+  - Zweigbibliothek Asien-/Afrikawissenschaften und Islamische Theologie (node/4221527005): kein Gebetsort (amenity=library)
+  - Furkan Bestattungen (node/13294527999): kein Gebetsort (amenity=mortuary)
+  - Muslimischer Wohlfahrtsdienst (node/14375559509): kein Gebetsort (amenity=social_facility)
+  - Ottoman Sufi Center (node/8265318082): kein Gebetsort (club=religion)
+  - Muslimischer Friedhof (node/12891034889): kein Gebetsort (landuse=cemetery)
+  - Türkischer Friedhof Berlin (relation/14207480): kein Gebetsort (landuse=cemetery)
+  - Arressalah, Gesellschaft zur Förderung des Koran und Arabisch-Unterrichts (node/2477352558): kein Gebetsort (office=association)
+  - Botschaft der Islamischen Republik Afghanistan (way/78061113): kein Gebetsort (office=diplomatic)
+  - Botschaft der Islamischen Republik Iran (way/33840382): kein Gebetsort (office=diplomatic)
+  - Botschaft der Islamischen Republik Mauretanien (node/6939507493): kein Gebetsort (office=diplomatic)
+  - Botschaft der Islamischen Republik Pakistan (way/26708487): kein Gebetsort (office=diplomatic)
+  - Iran Haus - Kulturabteilung der Botschaft der Islamischen Republik Iran (node/12158159241): kein Gebetsort (office=diplomatic)
+  - Al-Mustafa Institut (node/5105109937): kein Gebetsort (office=educational_institution)
+  - Taha (node/9057908953): kein Gebetsort (shop=funeral_directors)
+  - Islamischer Friedhof (node/5492274697): kein Gebetsort (tourism=information)
+  -  (way/977975939): religion=muslim ohne Gebetsort-Merkmal
+  (+ 7 unbenannte Nicht-Gebetsorte)

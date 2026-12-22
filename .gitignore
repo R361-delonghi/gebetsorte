@@ -1,0 +1,7 @@
+# Nicht veröffentlichen (siehe scripts/publish.pl)
+hinweise.txt
+screenshots/
+data/cache/
+data/quellen/
+*.tmp
+.DS_Store
